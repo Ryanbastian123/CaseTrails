@@ -1,0 +1,45 @@
+=== The ML model on the whole test file ===
+                all cards  without fraud-only cards
+payments      555719.0000               555556.0000
+frauds          2145.0000                 1982.0000
+cases           4814.0000                 4654.0000
+PR-AUC             0.9498                    0.9456
+fraud caught    2092.0000                 1932.0000
+false alarms    2722.0000                 2722.0000
+precision          0.4346                    0.4151
+recall             0.9753                    0.9748
+F1                 0.6012                    0.5823
+
+=== all 200 cases: 200 cases, 81 fraud, 119 genuine ===
+                    fraud caught  false alarms  precision  recall     F1  unsure  unsure, really fraud
+A                           73.0           8.0      0.901   0.901  0.901     0.0                   0.0
+B                           73.0          10.0      0.880   0.901  0.890     0.0                   0.0
+C                           64.0          31.0      0.674   0.790  0.727     6.0                   3.0
+C, unsure as fraud          67.0          34.0      0.663   0.827  0.736     NaN                   NaN
+F1 of C minus A, unsure as genuine: -0.174 (95% range -0.253 to -0.101)
+F1 of C minus B, unsure as genuine: -0.163 (95% range -0.241 to -0.090)
+F1 of B minus A, unsure as genuine: -0.011 (95% range -0.029 to +0.000)
+F1 of C minus A, unsure as fraud: -0.165 (95% range -0.241 to -0.095)
+F1 of C minus B, unsure as fraud: -0.154 (95% range -0.229 to -0.084)
+F1 of B minus A, unsure as fraud: -0.011 (95% range -0.029 to +0.000)
+
+=== without fraud-only cards: 192 cases, 73 fraud, 119 genuine ===
+                    fraud caught  false alarms  precision  recall     F1  unsure  unsure, really fraud
+A                           65.0           8.0      0.890   0.890  0.890     0.0                   0.0
+B                           65.0          10.0      0.867   0.890  0.878     0.0                   0.0
+C                           58.0          31.0      0.652   0.795  0.716     5.0                   2.0
+C, unsure as fraud          60.0          34.0      0.638   0.822  0.719     NaN                   NaN
+F1 of C minus A, unsure as genuine: -0.174 (95% range -0.260 to -0.097)
+F1 of C minus B, unsure as genuine: -0.162 (95% range -0.246 to -0.085)
+F1 of B minus A, unsure as genuine: -0.012 (95% range -0.031 to +0.000)
+F1 of C minus A, unsure as fraud: -0.172 (95% range -0.254 to -0.096)
+F1 of C minus B, unsure as fraud: -0.160 (95% range -0.241 to -0.084)
+F1 of B minus A, unsure as fraud: -0.012 (95% range -0.031 to +0.000)
+
+=== Evidence and time ===
+Reports accepted first time: 200, failed twice: 0
+Reasons whose number does not match the tool result: 0 of 580
+Reasons clearly read the wrong way: 63 of 580, in 55 reports
+Average tool calls: 4.0
+Median time per case: B 253 ms, C 18.6 s. A only compares two numbers.
+Cases interrupted by sleep (over 10 minutes): 3

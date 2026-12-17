@@ -1,0 +1,244 @@
+case 2653 done in 36.3 s
+case 1236 done in 24.9 s
+case 3235 done in 61704.1 s
+case 396 done in 22.3 s
+case 594 done in 19.5 s
+case 4390 done in 29.3 s
+case 772 done in 25.6 s
+case 2996 done in 26.7 s
+case 4775 done in 22.5 s
+case 476 done in 24.3 s
+case 4157 done in 23.3 s
+case 1759 done in 21.2 s
+case 308 done in 20.0 s
+case 705 done in 20.2 s
+case 3553 done in 20.8 s
+case 3426 done in 20.8 s
+case 573 done in 24.0 s
+case 1972 done in 15497.5 s
+case 744 done in 19.5 s
+case 4515 done in 11261.8 s
+case 3478 done in 17.0 s
+case 485 done in 17.4 s
+case 4633 done in 18.5 s
+case 1015 done in 19.3 s
+case 1829 done in 21.0 s
+case 4776 done in 20.4 s
+case 507 done in 17.7 s
+case 4728 done in 18.5 s
+case 4797 done in 17.5 s
+case 3250 done in 17.1 s
+case 407 done in 18.5 s
+case 1812 done in 20.0 s
+case 382 done in 19.4 s
+case 4561 done in 15.9 s
+case 1091 done in 19.1 s
+case 2373 done in 17.5 s
+case 3434 done in 17.9 s
+case 1182 done in 19.6 s
+case 4430 done in 19.0 s
+case 965 done in 16.7 s
+case 4677 done in 18.5 s
+case 2528 done in 23.4 s
+case 4590 done in 22.0 s
+case 1481 done in 14.2 s
+case 845 done in 17.0 s
+case 4765 done in 19.1 s
+case 4680 done in 18.4 s
+case 1540 done in 16.7 s
+case 3051 done in 19.9 s
+case 799 done in 14.2 s
+case 4488 done in 17.0 s
+case 515 done in 18.6 s
+case 4624 done in 15.3 s
+case 489 done in 17.7 s
+case 1688 done in 19.2 s
+case 4067 done in 19.0 s
+case 4356 done in 21.5 s
+case 3503 done in 17.9 s
+case 2574 done in 14.7 s
+case 3815 done in 16.5 s
+case 3713 done in 15.5 s
+case 2963 done in 16.6 s
+case 2456 done in 20.2 s
+case 2036 done in 16.3 s
+case 1473 done in 19.1 s
+case 2000 done in 20.1 s
+case 671 done in 22.1 s
+case 4706 done in 19.2 s
+case 2460 done in 21.9 s
+case 4303 done in 16.8 s
+case 4056 done in 15.6 s
+case 2814 done in 18.4 s
+case 3677 done in 20.4 s
+case 2359 done in 16.7 s
+case 600 done in 18.6 s
+case 968 done in 17.0 s
+case 4194 done in 16.8 s
+case 1352 done in 17.4 s
+case 2803 done in 18.7 s
+case 1246 done in 15.5 s
+case 4006 done in 12.8 s
+case 3455 done in 19.0 s
+case 322 done in 23.4 s
+case 636 done in 18.1 s
+case 4572 done in 21.3 s
+case 4695 done in 16.6 s
+case 2571 done in 14.2 s
+case 2787 done in 14.8 s
+case 2869 done in 20.3 s
+case 4069 done in 16.8 s
+case 4751 done in 19.1 s
+case 3738 done in 15.1 s
+case 564 done in 22.1 s
+case 767 done in 19.1 s
+case 2212 done in 20.3 s
+case 3884 done in 22.3 s
+case 533 done in 18.5 s
+case 498 done in 17.9 s
+case 2537 done in 17.7 s
+case 4735 done in 20.6 s
+case 3651 done in 17.3 s
+case 2332 done in 22.3 s
+case 3161 done in 13.9 s
+case 2843 done in 18.9 s
+case 185 done in 18.3 s
+case 3783 done in 22.0 s
+case 2912 done in 18.8 s
+case 1377 done in 17.9 s
+case 960 done in 17.9 s
+case 4045 done in 14.6 s
+case 483 done in 18.8 s
+case 1788 done in 17.3 s
+case 2355 done in 19.4 s
+case 1060 done in 17.6 s
+case 2029 done in 18.5 s
+case 3260 done in 17.3 s
+case 3203 done in 14.3 s
+case 4068 done in 19.6 s
+case 661 done in 19.5 s
+case 1363 done in 19.9 s
+case 3680 done in 18.9 s
+case 3291 done in 20.4 s
+case 4502 done in 18.4 s
+case 2277 done in 22.2 s
+case 1122 done in 15.1 s
+case 3527 done in 18.5 s
+case 4508 done in 17.3 s
+case 2281 done in 16.4 s
+case 3403 done in 19.9 s
+case 2940 done in 17.1 s
+case 3117 done in 22.0 s
+case 1891 done in 18.8 s
+case 1237 done in 17.8 s
+case 680 done in 19.6 s
+case 1444 done in 16.5 s
+case 1240 done in 15.8 s
+case 1901 done in 18.5 s
+case 1912 done in 16.1 s
+case 99 done in 14.6 s
+case 3973 done in 19.0 s
+case 1494 done in 18.2 s
+case 2153 done in 18.6 s
+case 2310 done in 20.2 s
+case 34 done in 13.2 s
+case 1194 done in 16.9 s
+case 3433 done in 14.7 s
+case 4380 done in 17.9 s
+case 3025 done in 20.5 s
+case 4640 done in 16.8 s
+case 2611 done in 13.0 s
+case 1029 done in 22.2 s
+case 4223 done in 19.8 s
+case 443 done in 13.5 s
+case 3741 done in 14.3 s
+case 4582 done in 18.4 s
+case 3215 done in 18.9 s
+case 3261 done in 19.3 s
+case 3269 done in 20.3 s
+case 3229 done in 14.2 s
+case 849 done in 22.0 s
+case 3945 done in 18.6 s
+case 3281 done in 19.3 s
+case 510 done in 20.3 s
+case 1562 done in 16.8 s
+case 552 done in 17.6 s
+case 1711 done in 17.2 s
+case 3610 done in 16.4 s
+case 1330 done in 18.5 s
+case 901 done in 17.7 s
+case 2786 done in 12.3 s
+case 431 done in 21.3 s
+case 839 done in 20.5 s
+case 2 done in 20.1 s
+case 4644 done in 20.8 s
+case 4396 done in 19.7 s
+case 832 done in 14.2 s
+case 2979 done in 20.7 s
+case 209 done in 20.6 s
+case 577 done in 20.2 s
+case 1704 done in 17.9 s
+case 3083 done in 17.9 s
+case 1217 done in 18.7 s
+case 2067 done in 20.5 s
+case 2846 done in 16.0 s
+case 2984 done in 16.1 s
+case 3885 done in 15.7 s
+case 1007 done in 23.4 s
+case 945 done in 17.0 s
+case 3999 done in 17.8 s
+case 3818 done in 21.5 s
+case 3936 done in 16.8 s
+case 3964 done in 18.3 s
+case 2555 done in 17.8 s
+case 704 done in 13.6 s
+case 1181 done in 19.2 s
+case 838 done in 17.8 s
+case 2807 done in 19.1 s
+case 2169 done in 21.2 s
+case 3921 done in 20.2 s
+case 1323 done in 14.7 s
+=== The ML model on the whole test file ===
+                all cards  without fraud-only cards
+payments      555719.0000               555556.0000
+frauds          2145.0000                 1982.0000
+cases           4814.0000                 4654.0000
+PR-AUC             0.9498                    0.9456
+fraud caught    2092.0000                 1932.0000
+false alarms    2722.0000                 2722.0000
+precision          0.4346                    0.4151
+recall             0.9753                    0.9748
+F1                 0.6012                    0.5823
+
+=== all 200 cases: 200 cases, 81 fraud, 119 genuine ===
+                    fraud caught  false alarms  precision  recall     F1  unsure  unsure, really fraud
+A                           73.0           8.0      0.901   0.901  0.901     0.0                   0.0
+B                           73.0          10.0      0.880   0.901  0.890     0.0                   0.0
+C                           64.0          31.0      0.674   0.790  0.727     6.0                   3.0
+C, unsure as fraud          67.0          34.0      0.663   0.827  0.736     NaN                   NaN
+F1 of C minus A, unsure as genuine: -0.174 (95% range -0.253 to -0.101)
+F1 of C minus B, unsure as genuine: -0.163 (95% range -0.241 to -0.090)
+F1 of B minus A, unsure as genuine: -0.011 (95% range -0.029 to +0.000)
+F1 of C minus A, unsure as fraud: -0.165 (95% range -0.241 to -0.095)
+F1 of C minus B, unsure as fraud: -0.154 (95% range -0.229 to -0.084)
+F1 of B minus A, unsure as fraud: -0.011 (95% range -0.029 to +0.000)
+
+=== without fraud-only cards: 192 cases, 73 fraud, 119 genuine ===
+                    fraud caught  false alarms  precision  recall     F1  unsure  unsure, really fraud
+A                           65.0           8.0      0.890   0.890  0.890     0.0                   0.0
+B                           65.0          10.0      0.867   0.890  0.878     0.0                   0.0
+C                           58.0          31.0      0.652   0.795  0.716     5.0                   2.0
+C, unsure as fraud          60.0          34.0      0.638   0.822  0.719     NaN                   NaN
+F1 of C minus A, unsure as genuine: -0.174 (95% range -0.260 to -0.097)
+F1 of C minus B, unsure as genuine: -0.162 (95% range -0.246 to -0.085)
+F1 of B minus A, unsure as genuine: -0.012 (95% range -0.031 to +0.000)
+F1 of C minus A, unsure as fraud: -0.172 (95% range -0.254 to -0.096)
+F1 of C minus B, unsure as fraud: -0.160 (95% range -0.241 to -0.084)
+F1 of B minus A, unsure as fraud: -0.012 (95% range -0.031 to +0.000)
+
+=== Evidence and time ===
+Reports accepted first time: 200, failed twice: 0
+Reasons whose number does not match the tool result: 0 of 580
+Reasons clearly read the wrong way: 63 of 580, in 55 reports
+Average tool calls: 4.0
+Time per case: B 11743 ms, C 460.7 s (slowest 61704.1 s). A only compares two numbers.

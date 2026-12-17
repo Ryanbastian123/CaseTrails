@@ -1,0 +1,1428 @@
+{
+ "model_on_test": {
+  "all cards": {
+   "payments": 555719,
+   "frauds": 2145,
+   "cases": 4814,
+   "PR-AUC": 0.9497590681046131,
+   "fraud caught": 2092,
+   "false alarms": 2722,
+   "precision": 0.4345658496053178,
+   "recall": 0.9752913752913753,
+   "F1": 0.6012358097427791
+  },
+  "without fraud-only cards": {
+   "payments": 555556,
+   "frauds": 1982,
+   "cases": 4654,
+   "PR-AUC": 0.945586053937635,
+   "fraud caught": 1932,
+   "false alarms": 2722,
+   "precision": 0.4151267726686721,
+   "recall": 0.9747729566094854,
+   "F1": 0.5822784810126582
+  }
+ },
+ "cases": [
+  {
+   "case_id": 2653,
+   "trans_num": "331c2636d581615190aaeb7d9679c01c",
+   "score": 0.04961237123493965,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 1236,
+   "trans_num": "c9d60e46517a66d3fc31737736dd4e2f",
+   "score": 0.9752215835509411,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 3235,
+   "trans_num": "c1cf28ea043c08ab22bdbdf20e5af40c",
+   "score": 0.06581465924999942,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 396,
+   "trans_num": "db58a9737e9c64eabcf5b5671e5e45e3",
+   "score": 0.9432761530006671,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 594,
+   "trans_num": "2ed0294bde87fa4e8389c1a8ad83f195",
+   "score": 0.11587136639550862,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 4390,
+   "trans_num": "2da568963644d1f92dd111ffc3137f57",
+   "score": 0.01687442070110827,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 772,
+   "trans_num": "9d6e31b4112884d09342eb612fd4a410",
+   "score": 0.9881756513771198,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 2996,
+   "trans_num": "d5a27950d22565757dcb9c515cf46307",
+   "score": 0.04735339565737812,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 4775,
+   "trans_num": "07030e56b5e0e08f31f84f2bef641125",
+   "score": 0.25730950503284306,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 476,
+   "trans_num": "18551ff9865aaab937d21ef3723f1081",
+   "score": 0.9967881152877037,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 4157,
+   "trans_num": "a9605942c1c72383eae209d343b2ca5b",
+   "score": 0.9946735738682378,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 1759,
+   "trans_num": "6a4b3820a94c4aeebb685557fe02fc05",
+   "score": 0.9992443881082138,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 308,
+   "trans_num": "abc49ab10396d16b6f89df633b4177d1",
+   "score": 0.2794038482193638,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 705,
+   "trans_num": "6af4fc38cb4e6895c657679912bfcdbf",
+   "score": 0.09319896427894905,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 3553,
+   "trans_num": "a774150535c44081c412a1f0a2a4b4b6",
+   "score": 0.9996962123275721,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 3426,
+   "trans_num": "aa494de8720f77cac7373ea9417e5e11",
+   "score": 0.39400890735256067,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 573,
+   "trans_num": "1539e67419edb520024f852e827e32a3",
+   "score": 0.34502054253709774,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 1972,
+   "trans_num": "2ff8280b90021e7de18116e841aaf427",
+   "score": 0.9975512431569764,
+   "is_fraud": 1,
+   "fraud_only_card": true
+  },
+  {
+   "case_id": 744,
+   "trans_num": "4f1077d7caab592a698de7ec0bffb2c9",
+   "score": 0.9949510966295584,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 4515,
+   "trans_num": "8f26d4a70b54c12d488e08e0212964a2",
+   "score": 0.017129802625233285,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 3478,
+   "trans_num": "c2c1cc7b2ad7f617015d27d207f9e490",
+   "score": 0.017258031456925064,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 485,
+   "trans_num": "1b35063dced63774c303eb1bf13e6934",
+   "score": 0.9973111767134304,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 4633,
+   "trans_num": "681542d6500549e740a2e65639807ec1",
+   "score": 0.017785729809240293,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 1015,
+   "trans_num": "d6944ae29679ff13585427fceed534db",
+   "score": 0.9985305472717381,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 1829,
+   "trans_num": "55a5b4aa983f6d748f17b6a25986d428",
+   "score": 0.09114862826671215,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 4776,
+   "trans_num": "d8d44ca1f9b8e975568d5926c3cdb684",
+   "score": 0.054060791083953355,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 507,
+   "trans_num": "6a5cdb5812a28c769a4cfa882f722f97",
+   "score": 0.03228233228427269,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 4728,
+   "trans_num": "0462ef3eb9b7b0db96f0b7325bc134ab",
+   "score": 0.2388898983720587,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 4797,
+   "trans_num": "c28d9baf26b578799d4adea7d5ca645d",
+   "score": 0.03650225948030885,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 3250,
+   "trans_num": "d68e0fcae2908b3ed3ac3371077a6856",
+   "score": 0.05104031928481498,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 407,
+   "trans_num": "844a2da4af1db95f9574f4a310102a69",
+   "score": 0.03356828414875346,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 1812,
+   "trans_num": "6e64b154d527dfdaae8a9532d01f2517",
+   "score": 0.9826866141515459,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 382,
+   "trans_num": "05668abc68d0c0f435bf53247eb44d99",
+   "score": 0.9656771512128058,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 4561,
+   "trans_num": "90d546319a93ab6c7922d294fd28895e",
+   "score": 0.1263297574153833,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 1091,
+   "trans_num": "7973d30b36598447428bfcf891a706a4",
+   "score": 0.2025120162050934,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 2373,
+   "trans_num": "cb6f813488269ee242718106acaca019",
+   "score": 0.9482837279043168,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 3434,
+   "trans_num": "a3711ee05c801d9aa80f14c6b0a858be",
+   "score": 0.984649660449945,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 1182,
+   "trans_num": "5c06e9dd7dba6906152cda6b5705b99c",
+   "score": 0.07458419985937728,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 4430,
+   "trans_num": "aead0e59a74973a49548d22dd7a15a0d",
+   "score": 0.028348644679647882,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 965,
+   "trans_num": "d27d68c01f894c52f85a9b7eafb7a4b0",
+   "score": 0.050635946135350586,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 4677,
+   "trans_num": "59e26dffa769ddd3a704813598149005",
+   "score": 0.16083774878991516,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 2528,
+   "trans_num": "eef627b93406f70561c599a51939b271",
+   "score": 0.9938666258148406,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 4590,
+   "trans_num": "a5ef5add0a0584bb6f017d5197552519",
+   "score": 0.03132948731586696,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 1481,
+   "trans_num": "9d1962a94792cafaaf069bf74d7cb636",
+   "score": 0.9995693848370215,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 845,
+   "trans_num": "63a74df3e6149bbeda243a8ddc7edcd5",
+   "score": 0.09458222030589465,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 4765,
+   "trans_num": "7ead82b950486496af48e2d65e467e79",
+   "score": 0.03604154691656103,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 4680,
+   "trans_num": "424ed1c3293ed1f4167672c94221f631",
+   "score": 0.10372879618867997,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 1540,
+   "trans_num": "f3e9c8c5fea15d42a9d8de51c93d4f78",
+   "score": 0.10404247756638174,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 3051,
+   "trans_num": "26b94008b6ac6fa735c85b3ea0d32178",
+   "score": 0.5354351078768419,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 799,
+   "trans_num": "1f4186d167468fe5df63857ab965d1aa",
+   "score": 0.9970013523000948,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 4488,
+   "trans_num": "8ba39424571fccea3bd277d60bf99327",
+   "score": 0.02190282700482833,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 515,
+   "trans_num": "b45ec08aa8250d729bd5982c152d5bc2",
+   "score": 0.08853730575785393,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 4624,
+   "trans_num": "2d56c811aefaa87b3560316c392a6fbe",
+   "score": 0.025868849945270996,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 489,
+   "trans_num": "828162333af09729da0b52e1c7aeb131",
+   "score": 0.2064534252392712,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 1688,
+   "trans_num": "f5954ec0ccf5f4ede971ef786313b390",
+   "score": 0.057774481064406115,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 4067,
+   "trans_num": "ae9414001129089d2309922b8bcfb7a6",
+   "score": 0.9982714631377154,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 4356,
+   "trans_num": "0da1dd5595e896b5ff8e7d8143b1ed6c",
+   "score": 0.7102479601743105,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 3503,
+   "trans_num": "fce1529f82ad89a7c2d6fba85c161306",
+   "score": 0.027604198285933707,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 2574,
+   "trans_num": "1352f5f821b77b49df4bc2329e5e249e",
+   "score": 0.9987505986574667,
+   "is_fraud": 1,
+   "fraud_only_card": true
+  },
+  {
+   "case_id": 3815,
+   "trans_num": "d80a5c7a2342aef6b3b730238259902d",
+   "score": 0.16091372075759205,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 3713,
+   "trans_num": "a27a0e748030102436aba5b6aa5f3d10",
+   "score": 0.9996577370505715,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 2963,
+   "trans_num": "0e78cd24561fb52e0602545314ba5320",
+   "score": 0.992332044832488,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 2456,
+   "trans_num": "a6db7e69164d5259524488d8ac94ea60",
+   "score": 0.48547089512320235,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 2036,
+   "trans_num": "e7d4e2c280169592aa5557648d1edbe4",
+   "score": 0.9988158792038047,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 1473,
+   "trans_num": "f8ffaad81eabe062fe1dd80b234e8240",
+   "score": 0.49667068244286383,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 2000,
+   "trans_num": "c685b6f80d8c4128e671c1485c5f7959",
+   "score": 0.21943077798423882,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 671,
+   "trans_num": "ee87ee96dbb1164aeb8b08354570cadd",
+   "score": 0.018667542141189382,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 4706,
+   "trans_num": "466f0a07ef88f4810946a7be2bd8a10b",
+   "score": 0.17495099473031303,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 2460,
+   "trans_num": "2b82f799e7d80f37e60a81b45870b4e6",
+   "score": 0.02102076494699441,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 4303,
+   "trans_num": "b1b4b5dd6a24ce4bf65e31dafd18635b",
+   "score": 0.38428885181790456,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 4056,
+   "trans_num": "af71cb9286c812dda396049da820f82f",
+   "score": 0.07037822121605872,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 2814,
+   "trans_num": "b4cf2e6382a71938572113abf336c557",
+   "score": 0.6444987622473322,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 3677,
+   "trans_num": "e701ac57bf6c39be63c27ff343c4fd60",
+   "score": 0.015115776828097149,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 2359,
+   "trans_num": "b1fe651e13056a1cd16bc231cdcbfdab",
+   "score": 0.9649007368893916,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 600,
+   "trans_num": "564cd4b86b2133d40fbf76131b4a3693",
+   "score": 0.050754783560189115,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 968,
+   "trans_num": "4e60c580219f34c698c5bf042c2679d4",
+   "score": 0.1202323701197096,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 4194,
+   "trans_num": "ab8435ba2350a5c0efc66449cdacabfd",
+   "score": 0.9994083068760024,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 1352,
+   "trans_num": "f1e9ad0e5b947dfbc8c78a7051e3da0f",
+   "score": 0.08711471296087551,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 2803,
+   "trans_num": "90d7dc1399b7fd242ce383427654ca75",
+   "score": 0.7640280044779233,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 1246,
+   "trans_num": "398c9d221d4fb18eaff5af1007044de0",
+   "score": 0.9994093941505247,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 4006,
+   "trans_num": "5b16c6d896078323abf6f72c8b96119b",
+   "score": 0.9956529338309285,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 3455,
+   "trans_num": "1cf306d56ec438da85c2da224a1b2eb1",
+   "score": 0.017499406869491606,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 322,
+   "trans_num": "c5090793f233531c3a15aa0a10c10ee2",
+   "score": 0.031510405411771004,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 636,
+   "trans_num": "8d413ea17f39c227b36a620db15613cf",
+   "score": 0.16204274406797955,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 4572,
+   "trans_num": "d165d9c511da146323cd8dd24188c8ee",
+   "score": 0.23929193645612173,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 4695,
+   "trans_num": "3687fab9543276c6aea41aff69ef8317",
+   "score": 0.020904215235743227,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 2571,
+   "trans_num": "58b9f844a3f8d70e39fc2ef709671460",
+   "score": 0.9981496363241624,
+   "is_fraud": 1,
+   "fraud_only_card": true
+  },
+  {
+   "case_id": 2787,
+   "trans_num": "1f778b71a8cbd0d1290d20304184c568",
+   "score": 0.9931983236812808,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 2869,
+   "trans_num": "789e963eda3579b834e31afb8b3d524a",
+   "score": 0.020177497962015126,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 4069,
+   "trans_num": "84322c35f9ceeaa9aef645b5969b99e8",
+   "score": 0.08648953664696299,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 4751,
+   "trans_num": "c33082e1a6499ffa3b26820e08d800e5",
+   "score": 0.03947131343415952,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 3738,
+   "trans_num": "ac445c4dac912c517c2cccf56bd7942a",
+   "score": 0.9959110852022175,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 564,
+   "trans_num": "594c18d403ac063e517f5b7fade8c9ba",
+   "score": 0.01583276581632477,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 767,
+   "trans_num": "40cbe4bd5ed6fe487b035a3f76e2e631",
+   "score": 0.08685794862746155,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 2212,
+   "trans_num": "865d1ccfcc9311dc39673e641930730b",
+   "score": 0.025027380890266814,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 3884,
+   "trans_num": "20d5fc1d58ca27ce3e724d0f575ab808",
+   "score": 0.9622026561419366,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 533,
+   "trans_num": "7f98b691c5aa6fe5d4dfdb16887c7603",
+   "score": 0.8214656299942762,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 498,
+   "trans_num": "4ac3fc4f6030397f6e721c9bace314bb",
+   "score": 0.9935897912306544,
+   "is_fraud": 1,
+   "fraud_only_card": true
+  },
+  {
+   "case_id": 2537,
+   "trans_num": "42681fb081021ab52852dea83c584e2e",
+   "score": 0.23513904908218064,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 4735,
+   "trans_num": "a72a7fe6326308a73b4fce84587a1f25",
+   "score": 0.017742169490972032,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 3651,
+   "trans_num": "8f221fb03e0558a6e837744a2a755906",
+   "score": 0.9792163796539433,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 2332,
+   "trans_num": "945944b2fc1e38370e6d92044576ff1a",
+   "score": 0.07183977546121136,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 3161,
+   "trans_num": "b0f9476adc02a9b53a9aa528545e0910",
+   "score": 0.999614709301223,
+   "is_fraud": 1,
+   "fraud_only_card": true
+  },
+  {
+   "case_id": 2843,
+   "trans_num": "0702b26633c479a8b7aed1e248a670eb",
+   "score": 0.027587711029088163,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 185,
+   "trans_num": "d37e0cc934191fce41caec5a3e0fc1f8",
+   "score": 0.2748502702267682,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 3783,
+   "trans_num": "7fb2126927e1918c36e39a038374bd35",
+   "score": 0.11961364053620423,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 2912,
+   "trans_num": "92d3b6051bb86de3f35d906c31663b4c",
+   "score": 0.027189958832949074,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 1377,
+   "trans_num": "2a5047ad342dbca90d80e9c4cc6e008d",
+   "score": 0.969125918766833,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 960,
+   "trans_num": "4e26e3ab4773b5cc585237e122e65a17",
+   "score": 0.9991018819711257,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 4045,
+   "trans_num": "3f368b3c5c88cd222a92081e3ce3eaf4",
+   "score": 0.9992655557804592,
+   "is_fraud": 1,
+   "fraud_only_card": true
+  },
+  {
+   "case_id": 483,
+   "trans_num": "fedd2f2dae7ee9f0d094c7f4b82759c3",
+   "score": 0.9986610768878139,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 1788,
+   "trans_num": "8fd9cbfbeecbfda75322e6c12795d627",
+   "score": 0.9995845530081363,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 2355,
+   "trans_num": "3d859fd8c57ca17f5ffdf16ce1934c0f",
+   "score": 0.3746228169950809,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 1060,
+   "trans_num": "1b5b8a7a256160cd517b72e0101830ad",
+   "score": 0.1832230207966377,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 2029,
+   "trans_num": "2d0d496b9fe1d9f475bf32750feaa043",
+   "score": 0.545229632226527,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 3260,
+   "trans_num": "da9a440dfa88d7615afb08b561fb1c63",
+   "score": 0.07466198421906799,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 3203,
+   "trans_num": "115a0816f262c5b0466229deada5004a",
+   "score": 0.9530849641409037,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 4068,
+   "trans_num": "0c9bc28d6452a97e3f4d9f83d8d901ad",
+   "score": 0.951714450750744,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 661,
+   "trans_num": "bc2a14ce62ced83a87267d51dbe3ba8e",
+   "score": 0.015799021310575184,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 1363,
+   "trans_num": "df6a2d1b16ad28b4679e9adbd2fb2375",
+   "score": 0.03130780280907191,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 3680,
+   "trans_num": "3f8b885305dc921dbaf0d549d7e412e6",
+   "score": 0.32821961697920027,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 3291,
+   "trans_num": "d342bea6d3e3733ff49b415541741b60",
+   "score": 0.09174322195493542,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 4502,
+   "trans_num": "2d671407b86cfbf99b47245d65e25563",
+   "score": 0.9970737011817258,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 2277,
+   "trans_num": "181f5f1363a0cd5768b3c143f5a12fb7",
+   "score": 0.03293050636777299,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 1122,
+   "trans_num": "21ca6b7691b79ea069cabd027cd43395",
+   "score": 0.031630066121257065,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 3527,
+   "trans_num": "5b8a000a8e910ad17fc08e44db807a45",
+   "score": 0.9859296369967804,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 4508,
+   "trans_num": "1f6496cac08540f0a2b682ef0974ef1e",
+   "score": 0.99876626015163,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 2281,
+   "trans_num": "1c54a2a7dcdabdf1a321f28fd92e7cc9",
+   "score": 0.07174816552454359,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 3403,
+   "trans_num": "57b9b9ec4c3fe15d1602af9113172f34",
+   "score": 0.04685311544097353,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 2940,
+   "trans_num": "e71215719785073ee70305bcee532d61",
+   "score": 0.9987502059396014,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 3117,
+   "trans_num": "f33f80ff4c98365a9155d60fcf9e6c02",
+   "score": 0.030989347999446727,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 1891,
+   "trans_num": "1ea15fb84836289a0b52b92b19acb99a",
+   "score": 0.06596841994080883,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 1237,
+   "trans_num": "18af4df0c5afda3d524cff8bb6ef5f92",
+   "score": 0.9803420086980122,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 680,
+   "trans_num": "4608056171ec316c4eea8c99ca42e5b6",
+   "score": 0.016526324021004755,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 1444,
+   "trans_num": "cf9577359eb0644214f91263868299ca",
+   "score": 0.01657350546946325,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 1240,
+   "trans_num": "e7adea19f8f25742aece0d31b0585a94",
+   "score": 0.9830183445165318,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 1901,
+   "trans_num": "4bef75658bae8368ae53b08b9ecaa26b",
+   "score": 0.9945663084035791,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 1912,
+   "trans_num": "438ba11f151f5c47724373726cc40de4",
+   "score": 0.09204773583244842,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 99,
+   "trans_num": "b971b65d32c1d9b36223370bb5744a94",
+   "score": 0.9943751040011215,
+   "is_fraud": 1,
+   "fraud_only_card": true
+  },
+  {
+   "case_id": 3973,
+   "trans_num": "e288e5176ff8c027fe3ca71b2efbdd68",
+   "score": 0.04082438861461999,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 1494,
+   "trans_num": "040cc84114c512d6ad022eb1ce344065",
+   "score": 0.015802767705820103,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 2153,
+   "trans_num": "4c8f15ac7419e6da9f538931689ff9e7",
+   "score": 0.9995266938630799,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 2310,
+   "trans_num": "821b6ffdc8dbe97c54f2703949f2f092",
+   "score": 0.03242678245734185,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 34,
+   "trans_num": "7220be6f2a92f9c1056d2bcf46c986bd",
+   "score": 0.996672098626957,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 1194,
+   "trans_num": "f5fca8b13dc8428bcd373c7561ab837a",
+   "score": 0.9989827385211247,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 3433,
+   "trans_num": "72dc751136af373dfafcac2e751128fe",
+   "score": 0.5152661540048852,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 4380,
+   "trans_num": "830e1ab3e3b355a8aca289c66f4d78af",
+   "score": 0.8279953166460069,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 3025,
+   "trans_num": "0b26fc30885429222073aa8b546a07ce",
+   "score": 0.3563573316586609,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 4640,
+   "trans_num": "e120f13b176013067dc5d1c3199f6342",
+   "score": 0.038279688621532124,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 2611,
+   "trans_num": "f99e7bc62ba39f9580cf1d5a06105f2c",
+   "score": 0.998566106315845,
+   "is_fraud": 1,
+   "fraud_only_card": true
+  },
+  {
+   "case_id": 1029,
+   "trans_num": "3a49db1387d972f3267b95b622a215e7",
+   "score": 0.2424645116605402,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 4223,
+   "trans_num": "c6a9064bcd7e38fa6cfa01e4df152f13",
+   "score": 0.25187902288097713,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 443,
+   "trans_num": "3dfbe4825787e8619004fe6fa9b784d6",
+   "score": 0.9984023525951286,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 3741,
+   "trans_num": "c1df1a05ae06414cccdd98cf0e80c5ed",
+   "score": 0.052037453912423315,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 4582,
+   "trans_num": "f109a08a07cfc39e66356a44e2cf325a",
+   "score": 0.03381270961801943,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 3215,
+   "trans_num": "46b0ecbf5893143fda5b3c8611053539",
+   "score": 0.06403801512525958,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 3261,
+   "trans_num": "173077d79c6d76390473ed9480c71907",
+   "score": 0.040610775515981794,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 3269,
+   "trans_num": "6d180186192dd7306fd30eab9640097e",
+   "score": 0.01929437407284978,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 3229,
+   "trans_num": "3666347a2fb2042ac590daf690ab7bbf",
+   "score": 0.021074032541143435,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 849,
+   "trans_num": "ffba5ffdda87610160ac283764027a75",
+   "score": 0.9342739692196007,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 3945,
+   "trans_num": "0d6b4b0ea3bdefc4572656830fcd7d60",
+   "score": 0.028306136778491787,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 3281,
+   "trans_num": "a056bb195095954a592909208d8fbffc",
+   "score": 0.4690338286396378,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 510,
+   "trans_num": "155174d72ff2aa7cb293fcb28d76cde5",
+   "score": 0.26737012348534367,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 1562,
+   "trans_num": "01be0c375b3119c4994c57bcdd30bba4",
+   "score": 0.11289757955759422,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 552,
+   "trans_num": "0620cd138351253402ea4e823ac7190d",
+   "score": 0.05628307596977888,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 1711,
+   "trans_num": "c45dee6383f0366e2a699fd9927beeed",
+   "score": 0.03025807440757395,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 3610,
+   "trans_num": "0a7272df2b6434385af33a90e561b642",
+   "score": 0.046492579054738824,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 1330,
+   "trans_num": "8dc78b2c20809e482c81d52ccb644de9",
+   "score": 0.9175666697912682,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 901,
+   "trans_num": "15f4f9e14cd11021d15c2aeab237d13e",
+   "score": 0.09048178343096745,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 2786,
+   "trans_num": "0298b93e090db33857f7a8e75010cba5",
+   "score": 0.9993377698856204,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 431,
+   "trans_num": "551403f96443d38fd563f6539a606684",
+   "score": 0.9966643785148531,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 839,
+   "trans_num": "36cb3ea22581db131ac57dc165e76a1c",
+   "score": 0.2770179756571127,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 2,
+   "trans_num": "d2556ba625bd1d60c3fc4c8cdc98f280",
+   "score": 0.031428017715052416,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 4644,
+   "trans_num": "e338fbdc18ceb41a1ae8a99c13d586ad",
+   "score": 0.01871637342179568,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 4396,
+   "trans_num": "828f7a2ffdff5ef4db57f2793e0a5df4",
+   "score": 0.07960170504880583,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 832,
+   "trans_num": "bb07c9171256dce872000c1766c15854",
+   "score": 0.9994506301900477,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 2979,
+   "trans_num": "145ca8a549b9f626453d9ba0c833c429",
+   "score": 0.04805058378921496,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 209,
+   "trans_num": "6295e48aef081245ccbc26cffaab4938",
+   "score": 0.07104249954429846,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 577,
+   "trans_num": "7bea201077e3066f97e609f482a64c97",
+   "score": 0.040210476401491994,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 1704,
+   "trans_num": "19344f70c2e87519d481ff479b2debf2",
+   "score": 0.9991537814024315,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 3083,
+   "trans_num": "c2f561d4579bbac5a115dec7819bbd34",
+   "score": 0.01964371166420365,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 1217,
+   "trans_num": "0e7bb135ec2801b8c33c6dace11a0248",
+   "score": 0.38481935015368274,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 2067,
+   "trans_num": "3f54a05b51efb7aa21764fcdff7f0336",
+   "score": 0.019580728879332068,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 2846,
+   "trans_num": "bd219ac4f8f3b54959042d33ee39cca6",
+   "score": 0.9990790706221468,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 2984,
+   "trans_num": "f04121b6d75bff970c86fafd9f3903d1",
+   "score": 0.9992878666114489,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 3885,
+   "trans_num": "1919d27e91d43b976831c335798a6548",
+   "score": 0.9780449919986947,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 1007,
+   "trans_num": "03b10e597c9215eaf497d60cbfd5b9db",
+   "score": 0.03811975168695124,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 945,
+   "trans_num": "92bdc319b353fd157593fb2d262c04d4",
+   "score": 0.9585678079230506,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 3999,
+   "trans_num": "4f90b3d24a5fc52cb0982534357f30ec",
+   "score": 0.9994625629650415,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 3818,
+   "trans_num": "d569903ffc94f15bfcf55fe7ea12f548",
+   "score": 0.19828619133371675,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 3936,
+   "trans_num": "07b18357966795a9b071d9ff599b7705",
+   "score": 0.999241136235165,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 3964,
+   "trans_num": "11b1eed849da28a997de166b52bda826",
+   "score": 0.031219767987878646,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 2555,
+   "trans_num": "59ad405689351b018ccdfa3d59c764db",
+   "score": 0.01660133140494895,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 704,
+   "trans_num": "00e1aa5fc1a0db12757e9ff6e820339d",
+   "score": 0.9995882446751722,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 1181,
+   "trans_num": "02b13d250d2e5fffb461717f3edd5b49",
+   "score": 0.02451412802536209,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 838,
+   "trans_num": "bbe2b493588a7806e7f8d551d0d33a77",
+   "score": 0.0343783255851312,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 2807,
+   "trans_num": "bbc159a1d1f20088f192fcd92bc331bd",
+   "score": 0.028564555781014286,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 2169,
+   "trans_num": "50490542c1a0cab1523892476bef9257",
+   "score": 0.9202800348642015,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 3921,
+   "trans_num": "6156cec10330cc9937096c05860f78ed",
+   "score": 0.014787629616435078,
+   "is_fraud": 0,
+   "fraud_only_card": false
+  },
+  {
+   "case_id": 1323,
+   "trans_num": "b19be96e070fa47f97a23ad9852fcc91",
+   "score": 0.9248498697536253,
+   "is_fraud": 1,
+   "fraud_only_card": false
+  }
+ ]
+}

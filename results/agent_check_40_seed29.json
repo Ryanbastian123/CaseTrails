@@ -1,0 +1,4528 @@
+[
+ {
+  "case_id": 624,
+  "is_fraud": 1,
+  "reasons": [
+   {
+    "tool": "find_similar_cases",
+    "fact": "percent_fraud",
+    "value": 89.4,
+    "points_to": "fraud",
+    "explanation": "The similar cases show a very high percentage of fraud (89.4%)."
+   },
+   {
+    "tool": "get_spending_history",
+    "fact": "this_amount_vs_average",
+    "value": 5.1,
+    "points_to": "fraud",
+    "explanation": "The payment amount is 5.1 times larger than the average, which is a significant deviation and often associated with fraud."
+   }
+  ],
+  "could_not_determine": [
+   "total_spent_vs_usual",
+   "km_from_home"
+  ],
+  "verdict": "likely_fraud",
+  "summary": "Given the high percentage of similar flagged payments being fraudulent and the unusually large amount, the payment is likely fraudulent.",
+  "tool_calls": [
+   {
+    "tool": "find_similar_cases",
+    "arguments": {},
+    "result": {
+     "searched_for": "2019 payments in grocery_pos, amount within 20%, time within 1 hour(s)",
+     "similar_payments": 463,
+     "of_which_fraud": 414,
+     "percent_fraud": 89.4,
+     "percent_fraud_among_all_2019_payments": 0.56
+    }
+   },
+   {
+    "tool": "get_spending_history",
+    "arguments": {},
+    "result": {
+     "this_amount": 309.2,
+     "this_category": "grocery_pos",
+     "this_hour": 3,
+     "earlier_payments": 1533,
+     "first_payment_date": "2019-01-01",
+     "average_amount": 60.88,
+     "largest_amount": 1190.43,
+     "this_amount_vs_average": 5.1,
+     "percent_of_earlier_payments_this_large": 1.7,
+     "earlier_payments_in_this_category": 139,
+     "percent_of_earlier_payments_within_1_hour_of_this_time": 11.6,
+     "average_amount_in_this_category": 128.74,
+     "largest_amount_in_this_category": 190.17,
+     "this_amount_vs_category_average": 2.4
+    }
+   },
+   {
+    "tool": "get_recent_activity",
+    "arguments": {
+     "hours": 24
+    },
+    "result": {
+     "hours_checked": 24,
+     "payments": 0,
+     "total_spent": 0,
+     "usual_payments_in_this_many_hours": 3.9,
+     "usual_spent_in_this_many_hours": 236.27,
+     "total_spent_vs_usual": 0.0,
+     "latest_payments": []
+    }
+   },
+   {
+    "tool": "check_location",
+    "arguments": {},
+    "result": {
+     "km_from_home": 70.8,
+     "usual_km_from_home": 78.5,
+     "largest_earlier_km": 137.5,
+     "percent_of_earlier_payments_at_least_this_far": 58.3
+    }
+   }
+  ],
+  "rejected_attempts": [],
+  "valid": true,
+  "seconds": 14.1,
+  "model": "qwen2.5:7b"
+ },
+ {
+  "case_id": 2834,
+  "is_fraud": 1,
+  "reasons": [
+   {
+    "tool": "find_similar_cases",
+    "fact": "percent_fraud",
+    "value": 26.6,
+    "points_to": "genuine",
+    "explanation": "The percent_fraud among similar payments is 26.6%, which is below 10%, indicating a low likelihood of fraud."
+   },
+   {
+    "tool": "get_spending_history",
+    "fact": "this_amount_vs_average",
+    "value": 0.2,
+    "points_to": "genuine",
+    "explanation": "The amount of 12.19 is 20% of the average amount, which is within the usual range, suggesting it is a genuine payment."
+   },
+   {
+    "tool": "get_recent_activity",
+    "fact": "total_spent_vs_usual",
+    "value": 15.5,
+    "points_to": "fraud",
+    "explanation": "The total spent in the last 24 hours is 15.5 times the usual, which is a significant increase and a strong sign of fraud."
+   }
+  ],
+  "could_not_determine": [
+   "Distance from home is almost the same for fraud and genuine payments, so this does not provide a clear indication."
+  ],
+  "verdict": "likely_fraud",
+  "summary": "The payment amount is within usual ranges, but the recent spending pattern is highly unusual, suggesting this payment is likely fraudulent.",
+  "tool_calls": [
+   {
+    "tool": "find_similar_cases",
+    "arguments": {},
+    "result": {
+     "searched_for": "2019 payments in grocery_net, amount within 20%, time within 1 hour(s)",
+     "similar_payments": 124,
+     "of_which_fraud": 33,
+     "percent_fraud": 26.6,
+     "percent_fraud_among_all_2019_payments": 0.56
+    }
+   },
+   {
+    "tool": "get_spending_history",
+    "arguments": {},
+    "result": {
+     "this_amount": 12.19,
+     "this_category": "grocery_net",
+     "this_hour": 1,
+     "earlier_payments": 1420,
+     "first_payment_date": "2019-01-01",
+     "average_amount": 53.5,
+     "largest_amount": 3154.71,
+     "this_amount_vs_average": 0.2,
+     "percent_of_earlier_payments_this_large": 58.2,
+     "earlier_payments_in_this_category": 73,
+     "percent_of_earlier_payments_within_1_hour_of_this_time": 4.3,
+     "average_amount_in_this_category": 39.01,
+     "largest_amount_in_this_category": 76.85,
+     "this_amount_vs_category_average": 0.3
+    }
+   },
+   {
+    "tool": "get_recent_activity",
+    "arguments": {
+     "hours": 24
+    },
+    "result": {
+     "hours_checked": 24,
+     "payments": 5,
+     "total_spent": 2339.61,
+     "usual_payments_in_this_many_hours": 2.9,
+     "usual_spent_in_this_many_hours": 151.31,
+     "total_spent_vs_usual": 15.5,
+     "latest_payments": [
+      {
+       "hours_before": 0.7,
+       "amount": 9.49,
+       "category": "gas_transport"
+      },
+      {
+       "hours_before": 1.4,
+       "amount": 1129.57,
+       "category": "shopping_net"
+      },
+      {
+       "hours_before": 2.5,
+       "amount": 906.28,
+       "category": "shopping_net"
+      },
+      {
+       "hours_before": 19.1,
+       "amount": 283.24,
+       "category": "grocery_pos"
+      },
+      {
+       "hours_before": 21.8,
+       "amount": 11.03,
+       "category": "gas_transport"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "check_location",
+    "arguments": {},
+    "result": {
+     "km_from_home": 56.5,
+     "usual_km_from_home": 77.1,
+     "largest_earlier_km": 138.0,
+     "percent_of_earlier_payments_at_least_this_far": 71.8
+    }
+   }
+  ],
+  "rejected_attempts": [],
+  "valid": true,
+  "seconds": 17.9,
+  "model": "qwen2.5:7b"
+ },
+ {
+  "case_id": 2365,
+  "is_fraud": 1,
+  "reasons": [
+   {
+    "tool": "find_similar_cases",
+    "fact": "percent_fraud",
+    "value": 32.5,
+    "points_to": "genuine",
+    "explanation": "The percent_fraud among similar payments is 32.5%, which is below 50%, suggesting the payment is more likely genuine."
+   },
+   {
+    "tool": "get_spending_history",
+    "fact": "this_amount_vs_average",
+    "value": 12.4,
+    "points_to": "genuine",
+    "explanation": "The amount of 747.9 is 12.4 times the average amount, which is unusually large but not as extreme as some other flagged payments."
+   },
+   {
+    "tool": "get_recent_activity",
+    "fact": "total_spent_vs_usual",
+    "value": 15.4,
+    "points_to": "genuine",
+    "explanation": "The total spent in the last 24 hours is 15.4 times the usual, which is a significant increase but not as extreme as some other flagged payments."
+   }
+  ],
+  "could_not_determine": [
+   "Distance from home is almost the same for fraud and genuine payments, so this does not provide a clear indication."
+  ],
+  "verdict": "likely_genuine",
+  "summary": "The payment is likely genuine based on the relatively low percent_fraud among similar payments and the moderate increase in spending, though the amount is unusually large.",
+  "tool_calls": [
+   {
+    "tool": "find_similar_cases",
+    "arguments": {},
+    "result": {
+     "searched_for": "2019 payments in misc_pos, amount within 20%, time within 1 hour(s)",
+     "similar_payments": 77,
+     "of_which_fraud": 25,
+     "percent_fraud": 32.5,
+     "percent_fraud_among_all_2019_payments": 0.56
+    }
+   },
+   {
+    "tool": "get_spending_history",
+    "arguments": {},
+    "result": {
+     "this_amount": 747.9,
+     "this_category": "misc_pos",
+     "this_hour": 1,
+     "earlier_payments": 1791,
+     "first_payment_date": "2019-01-01",
+     "average_amount": 60.43,
+     "largest_amount": 2640.36,
+     "this_amount_vs_average": 12.4,
+     "percent_of_earlier_payments_this_large": 0.8,
+     "earlier_payments_in_this_category": 116,
+     "percent_of_earlier_payments_within_1_hour_of_this_time": 6.6,
+     "average_amount_in_this_category": 61.72,
+     "largest_amount_in_this_category": 1422.28,
+     "this_amount_vs_category_average": 12.1
+    }
+   },
+   {
+    "tool": "get_recent_activity",
+    "arguments": {
+     "hours": 24
+    },
+    "result": {
+     "hours_checked": 24,
+     "payments": 10,
+     "total_spent": 3440.64,
+     "usual_payments_in_this_many_hours": 3.8,
+     "usual_spent_in_this_many_hours": 223.46,
+     "total_spent_vs_usual": 15.4,
+     "latest_payments": [
+      {
+       "hours_before": 0.1,
+       "amount": 367.43,
+       "category": "grocery_pos"
+      },
+      {
+       "hours_before": 1.2,
+       "amount": 361.45,
+       "category": "grocery_pos"
+      },
+      {
+       "hours_before": 1.4,
+       "amount": 1022.39,
+       "category": "shopping_net"
+      },
+      {
+       "hours_before": 2.0,
+       "amount": 201.97,
+       "category": "home"
+      },
+      {
+       "hours_before": 2.3,
+       "amount": 248.93,
+       "category": "home"
+      },
+      {
+       "hours_before": 2.3,
+       "amount": 828.82,
+       "category": "shopping_pos"
+      },
+      {
+       "hours_before": 2.4,
+       "amount": 20.56,
+       "category": "personal_care"
+      },
+      {
+       "hours_before": 2.7,
+       "amount": 18.96,
+       "category": "health_fitness"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "check_location",
+    "arguments": {},
+    "result": {
+     "km_from_home": 90.4,
+     "usual_km_from_home": 77.3,
+     "largest_earlier_km": 137.1,
+     "percent_of_earlier_payments_at_least_this_far": 32.2
+    }
+   }
+  ],
+  "rejected_attempts": [],
+  "valid": true,
+  "seconds": 18.9,
+  "model": "qwen2.5:7b"
+ },
+ {
+  "case_id": 711,
+  "is_fraud": 1,
+  "reasons": [
+   {
+    "tool": "find_similar_cases",
+    "fact": "percent_fraud",
+    "value": 98.4,
+    "points_to": "fraud",
+    "explanation": "The similar payments show a very high fraud rate of 98.4%."
+   },
+   {
+    "tool": "get_spending_history",
+    "fact": "this_amount_vs_average",
+    "value": 5.2,
+    "points_to": "fraud",
+    "explanation": "The payment amount is 5.2 times the average, which is unusually large and points to fraud."
+   },
+   {
+    "tool": "get_recent_activity",
+    "fact": "total_spent_vs_usual",
+    "value": 3.0,
+    "points_to": "fraud",
+    "explanation": "The total spent in the last 24 hours is 3.0 times the usual, indicating a burst of spending, which is a sign of fraud."
+   }
+  ],
+  "could_not_determine": [
+   "Distance from home is almost the same for fraud and genuine payments, so this does not provide a clear indication."
+  ],
+  "verdict": "likely_fraud",
+  "summary": "The payment is highly suspicious due to the high similarity to fraudulent cases, unusually large amount, and a burst of spending in the last 24 hours.",
+  "tool_calls": [
+   {
+    "tool": "find_similar_cases",
+    "arguments": {},
+    "result": {
+     "searched_for": "2019 payments in grocery_pos, amount within 20%, time within 1 hour(s)",
+     "similar_payments": 622,
+     "of_which_fraud": 612,
+     "percent_fraud": 98.4,
+     "percent_fraud_among_all_2019_payments": 0.56
+    }
+   },
+   {
+    "tool": "get_spending_history",
+    "arguments": {},
+    "result": {
+     "this_amount": 327.52,
+     "this_category": "grocery_pos",
+     "this_hour": 1,
+     "earlier_payments": 756,
+     "first_payment_date": "2019-01-01",
+     "average_amount": 63.42,
+     "largest_amount": 1335.17,
+     "this_amount_vs_average": 5.2,
+     "percent_of_earlier_payments_this_large": 1.7,
+     "earlier_payments_in_this_category": 69,
+     "percent_of_earlier_payments_within_1_hour_of_this_time": 14.7,
+     "average_amount_in_this_category": 90.26,
+     "largest_amount_in_this_category": 272.83,
+     "this_amount_vs_category_average": 3.6
+    }
+   },
+   {
+    "tool": "get_recent_activity",
+    "arguments": {
+     "hours": 24
+    },
+    "result": {
+     "hours_checked": 24,
+     "payments": 2,
+     "total_spent": 363.58,
+     "usual_payments_in_this_many_hours": 1.9,
+     "usual_spent_in_this_many_hours": 119.61,
+     "total_spent_vs_usual": 3.0,
+     "latest_payments": [
+      {
+       "hours_before": 0.2,
+       "amount": 272.83,
+       "category": "grocery_pos"
+      },
+      {
+       "hours_before": 7.3,
+       "amount": 90.75,
+       "category": "personal_care"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "check_location",
+    "arguments": {},
+    "result": {
+     "km_from_home": 98.5,
+     "usual_km_from_home": 85.7,
+     "largest_earlier_km": 144.9,
+     "percent_of_earlier_payments_at_least_this_far": 30.3
+    }
+   }
+  ],
+  "rejected_attempts": [],
+  "valid": true,
+  "seconds": 19.2,
+  "model": "qwen2.5:7b"
+ },
+ {
+  "case_id": 4181,
+  "is_fraud": 1,
+  "reasons": [
+   {
+    "tool": "find_similar_cases",
+    "fact": "percent_fraud",
+    "value": 38.1,
+    "points_to": "fraud",
+    "explanation": "The percent_fraud among similar payments is 38.1%, which is above 10% and suggests a higher likelihood of fraud."
+   },
+   {
+    "tool": "get_spending_history",
+    "fact": "this_amount_vs_average",
+    "value": 11.3,
+    "points_to": "fraud",
+    "explanation": "The payment amount is 11.3 times the average amount, which is unusually large and points towards fraud."
+   },
+   {
+    "tool": "get_recent_activity",
+    "fact": "total_spent_vs_usual",
+    "value": 19.2,
+    "points_to": "fraud",
+    "explanation": "The total spent in the last 24 hours is 19.2 times the usual, indicating a significant burst of spending, which is a sign of fraud."
+   }
+  ],
+  "could_not_determine": [
+   "Distance from home is almost the same for fraud and genuine payments, so this does not provide a clear indication."
+  ],
+  "verdict": "likely_fraud",
+  "summary": "The payment is likely fraudulent due to the unusually large amount, a significant burst of spending, and a high percent_fraud among similar payments.",
+  "tool_calls": [
+   {
+    "tool": "find_similar_cases",
+    "arguments": {},
+    "result": {
+     "searched_for": "2019 payments in shopping_net, amount within 20%, time within 1 hour(s)",
+     "similar_payments": 118,
+     "of_which_fraud": 45,
+     "percent_fraud": 38.1,
+     "percent_fraud_among_all_2019_payments": 0.56
+    }
+   },
+   {
+    "tool": "get_spending_history",
+    "arguments": {},
+    "result": {
+     "this_amount": 1065.91,
+     "this_category": "shopping_net",
+     "this_hour": 17,
+     "earlier_payments": 1534,
+     "first_payment_date": "2019-01-01",
+     "average_amount": 94.4,
+     "largest_amount": 1105.6,
+     "this_amount_vs_average": 11.3,
+     "percent_of_earlier_payments_this_large": 0.1,
+     "earlier_payments_in_this_category": 127,
+     "percent_of_earlier_payments_within_1_hour_of_this_time": 14.1,
+     "average_amount_in_this_category": 114.33,
+     "largest_amount_in_this_category": 1105.6,
+     "this_amount_vs_category_average": 9.3
+    }
+   },
+   {
+    "tool": "get_recent_activity",
+    "arguments": {
+     "hours": 24
+    },
+    "result": {
+     "hours_checked": 24,
+     "payments": 8,
+     "total_spent": 5029.31,
+     "usual_payments_in_this_many_hours": 2.9,
+     "usual_spent_in_this_many_hours": 262.09,
+     "total_spent_vs_usual": 19.2,
+     "latest_payments": [
+      {
+       "hours_before": 1.1,
+       "amount": 678.99,
+       "category": "misc_net"
+      },
+      {
+       "hours_before": 13.4,
+       "amount": 10.78,
+       "category": "grocery_net"
+      },
+      {
+       "hours_before": 17.7,
+       "amount": 331.0,
+       "category": "grocery_pos"
+      },
+      {
+       "hours_before": 17.8,
+       "amount": 1105.6,
+       "category": "shopping_net"
+      },
+      {
+       "hours_before": 18.0,
+       "amount": 283.38,
+       "category": "grocery_pos"
+      },
+      {
+       "hours_before": 18.4,
+       "amount": 766.4,
+       "category": "shopping_pos"
+      },
+      {
+       "hours_before": 18.5,
+       "amount": 882.62,
+       "category": "shopping_net"
+      },
+      {
+       "hours_before": 18.9,
+       "amount": 970.54,
+       "category": "shopping_net"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "check_location",
+    "arguments": {},
+    "result": {
+     "km_from_home": 29.7,
+     "usual_km_from_home": 76.1,
+     "largest_earlier_km": 137.6,
+     "percent_of_earlier_payments_at_least_this_far": 92.3
+    }
+   }
+  ],
+  "rejected_attempts": [],
+  "valid": true,
+  "seconds": 17.0,
+  "model": "qwen2.5:7b"
+ },
+ {
+  "case_id": 2817,
+  "is_fraud": 0,
+  "reasons": [
+   {
+    "tool": "find_similar_cases",
+    "fact": "percent_fraud",
+    "value": 0.0,
+    "points_to": "genuine",
+    "explanation": "The similar payments had a percent_fraud of 0.0, indicating that this payment is likely genuine."
+   },
+   {
+    "tool": "get_spending_history",
+    "fact": "this_amount_vs_average",
+    "value": 0.1,
+    "points_to": "genuine",
+    "explanation": "The amount of 3.46 is only 10% of the average amount, which is a small transaction and points towards genuine activity."
+   },
+   {
+    "tool": "get_recent_activity",
+    "fact": "total_spent_vs_usual",
+    "value": 4.2,
+    "points_to": "genuine",
+    "explanation": "The total spent in the last 24 hours is 4.2 times the usual, which is within the range where only 4% of payments are fraudulent."
+   }
+  ],
+  "could_not_determine": [
+   "The distance from home did not provide a clear indication of fraud or genuine activity."
+  ],
+  "verdict": "likely_genuine",
+  "summary": "The payment is likely genuine based on the low percent_fraud among similar payments, the small amount compared to usual, and the spending pattern within the last 24 hours.",
+  "tool_calls": [
+   {
+    "tool": "find_similar_cases",
+    "arguments": {},
+    "result": {
+     "searched_for": "2019 payments in misc_pos, amount within 20%, time within 1 hour(s)",
+     "similar_payments": 588,
+     "of_which_fraud": 0,
+     "percent_fraud": 0.0,
+     "percent_fraud_among_all_2019_payments": 0.56
+    }
+   },
+   {
+    "tool": "get_spending_history",
+    "arguments": {},
+    "result": {
+     "this_amount": 3.46,
+     "this_category": "misc_pos",
+     "this_hour": 22,
+     "earlier_payments": 2770,
+     "first_payment_date": "2019-01-01",
+     "average_amount": 51.83,
+     "largest_amount": 2684.48,
+     "this_amount_vs_average": 0.1,
+     "percent_of_earlier_payments_this_large": 88.7,
+     "earlier_payments_in_this_category": 189,
+     "percent_of_earlier_payments_within_1_hour_of_this_time": 18.4,
+     "average_amount_in_this_category": 47.9,
+     "largest_amount_in_this_category": 1805.72,
+     "this_amount_vs_category_average": 0.1
+    }
+   },
+   {
+    "tool": "get_recent_activity",
+    "arguments": {
+     "hours": 24
+    },
+    "result": {
+     "hours_checked": 24,
+     "payments": 4,
+     "total_spent": 1238.06,
+     "usual_payments_in_this_many_hours": 5.7,
+     "usual_spent_in_this_many_hours": 292.33,
+     "total_spent_vs_usual": 4.2,
+     "latest_payments": [
+      {
+       "hours_before": 1.7,
+       "amount": 160.58,
+       "category": "misc_pos"
+      },
+      {
+       "hours_before": 2.7,
+       "amount": 19.18,
+       "category": "kids_pets"
+      },
+      {
+       "hours_before": 9.0,
+       "amount": 1025.19,
+       "category": "shopping_net"
+      },
+      {
+       "hours_before": 23.5,
+       "amount": 33.11,
+       "category": "kids_pets"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "check_location",
+    "arguments": {},
+    "result": {
+     "km_from_home": 101.8,
+     "usual_km_from_home": 73.1,
+     "largest_earlier_km": 131.4,
+     "percent_of_earlier_payments_at_least_this_far": 18.5
+    }
+   }
+  ],
+  "rejected_attempts": [],
+  "valid": true,
+  "seconds": 20.0,
+  "model": "qwen2.5:7b"
+ },
+ {
+  "case_id": 3219,
+  "is_fraud": 0,
+  "reasons": [
+   {
+    "tool": "find_similar_cases",
+    "fact": "percent_fraud",
+    "value": 0.5,
+    "points_to": "genuine",
+    "explanation": "Only 0.5% of similar payments were fraud, suggesting this payment is genuine."
+   },
+   {
+    "tool": "get_spending_history",
+    "fact": "this_amount_vs_average",
+    "value": 0.0,
+    "points_to": "genuine",
+    "explanation": "The payment amount is 0.0 times the average, indicating it is a small, typical travel expense."
+   },
+   {
+    "tool": "get_recent_activity",
+    "fact": "total_spent_vs_usual",
+    "value": 3.0,
+    "points_to": "genuine",
+    "explanation": "The total spent in the last 24 hours is 3.0 times the usual, but this is not unusually high for a travel expense."
+   }
+  ],
+  "could_not_determine": [
+   "Distance from home is almost the same for fraud and genuine payments, so this does not provide a clear indication."
+  ],
+  "verdict": "likely_genuine",
+  "summary": "The payment is likely genuine based on the low fraud rate among similar transactions and the typical amount for a travel expense. The recent large spending is not unusual for this category.",
+  "tool_calls": [
+   {
+    "tool": "find_similar_cases",
+    "arguments": {},
+    "result": {
+     "searched_for": "2019 payments in travel, amount within 20%, time within 1 hour(s)",
+     "similar_payments": 222,
+     "of_which_fraud": 1,
+     "percent_fraud": 0.5,
+     "percent_fraud_among_all_2019_payments": 0.56
+    }
+   },
+   {
+    "tool": "get_spending_history",
+    "arguments": {},
+    "result": {
+     "this_amount": 1.23,
+     "this_category": "travel",
+     "this_hour": 23,
+     "earlier_payments": 1880,
+     "first_payment_date": "2019-01-01",
+     "average_amount": 64.16,
+     "largest_amount": 2815.06,
+     "this_amount_vs_average": 0.0,
+     "percent_of_earlier_payments_this_large": 99.0,
+     "earlier_payments_in_this_category": 55,
+     "percent_of_earlier_payments_within_1_hour_of_this_time": 14.0,
+     "average_amount_in_this_category": 10.92,
+     "largest_amount_in_this_category": 262.39,
+     "this_amount_vs_category_average": 0.1
+    }
+   },
+   {
+    "tool": "get_recent_activity",
+    "arguments": {
+     "hours": 24
+    },
+    "result": {
+     "hours_checked": 24,
+     "payments": 2,
+     "total_spent": 726.27,
+     "usual_payments_in_this_many_hours": 3.8,
+     "usual_spent_in_this_many_hours": 239.97,
+     "total_spent_vs_usual": 3.0,
+     "latest_payments": [
+      {
+       "hours_before": 1.6,
+       "amount": 668.86,
+       "category": "shopping_net"
+      },
+      {
+       "hours_before": 15.3,
+       "amount": 57.41,
+       "category": "gas_transport"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "check_location",
+    "arguments": {},
+    "result": {
+     "km_from_home": 80.5,
+     "usual_km_from_home": 76.2,
+     "largest_earlier_km": 139.0,
+     "percent_of_earlier_payments_at_least_this_far": 45.0
+    }
+   }
+  ],
+  "rejected_attempts": [],
+  "valid": true,
+  "seconds": 20.8,
+  "model": "qwen2.5:7b"
+ },
+ {
+  "case_id": 3404,
+  "is_fraud": 1,
+  "reasons": [
+   {
+    "tool": "find_similar_cases",
+    "fact": "percent_fraud",
+    "value": 1.7,
+    "points_to": "genuine",
+    "explanation": "The percent_fraud among similar payments is 1.7%, which is below 10%, indicating a low likelihood of fraud."
+   },
+   {
+    "tool": "get_spending_history",
+    "fact": "this_amount_vs_average",
+    "value": 3.3,
+    "points_to": "genuine",
+    "explanation": "The payment amount is 3.3 times the average amount, which is within the range where only 1.5% of payments are fraud."
+   },
+   {
+    "tool": "get_recent_activity",
+    "fact": "total_spent_vs_usual",
+    "value": 7.9,
+    "points_to": "genuine",
+    "explanation": "The total spent in the last 24 hours is 7.9 times the usual, which is within the range where only 44% of payments are fraud."
+   }
+  ],
+  "could_not_determine": [
+   "Distance from home is almost the same for fraud and genuine payments, so this does not provide a clear indication."
+  ],
+  "verdict": "likely_genuine",
+  "summary": "The payment is similar to genuine payments in terms of amount and spending pattern, with a low fraud rate among similar cases.",
+  "tool_calls": [
+   {
+    "tool": "find_similar_cases",
+    "arguments": {},
+    "result": {
+     "searched_for": "2019 payments in grocery_pos, amount within 50%, time within 3 hour(s)",
+     "similar_payments": 2948,
+     "of_which_fraud": 49,
+     "percent_fraud": 1.7,
+     "percent_fraud_among_all_2019_payments": 0.56
+    }
+   },
+   {
+    "tool": "get_spending_history",
+    "arguments": {},
+    "result": {
+     "this_amount": 306.27,
+     "this_category": "grocery_pos",
+     "this_hour": 13,
+     "earlier_payments": 472,
+     "first_payment_date": "2019-01-01",
+     "average_amount": 91.81,
+     "largest_amount": 7708.1,
+     "this_amount_vs_average": 3.3,
+     "percent_of_earlier_payments_this_large": 1.5,
+     "earlier_payments_in_this_category": 51,
+     "percent_of_earlier_payments_within_1_hour_of_this_time": 9.5,
+     "average_amount_in_this_category": 102.07,
+     "largest_amount_in_this_category": 330.54,
+     "this_amount_vs_category_average": 3.0
+    }
+   },
+   {
+    "tool": "get_recent_activity",
+    "arguments": {
+     "hours": 24
+    },
+    "result": {
+     "hours_checked": 24,
+     "payments": 3,
+     "total_spent": 662.06,
+     "usual_payments_in_this_many_hours": 0.9,
+     "usual_spent_in_this_many_hours": 84.08,
+     "total_spent_vs_usual": 7.9,
+     "latest_payments": [
+      {
+       "hours_before": 11.2,
+       "amount": 330.54,
+       "category": "grocery_pos"
+      },
+      {
+       "hours_before": 11.7,
+       "amount": 12.87,
+       "category": "gas_transport"
+      },
+      {
+       "hours_before": 13.4,
+       "amount": 318.65,
+       "category": "grocery_pos"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "check_location",
+    "arguments": {},
+    "result": {
+     "km_from_home": 48.5,
+     "usual_km_from_home": 77.7,
+     "largest_earlier_km": 138.4,
+     "percent_of_earlier_payments_at_least_this_far": 80.7
+    }
+   }
+  ],
+  "rejected_attempts": [],
+  "valid": true,
+  "seconds": 18.3,
+  "model": "qwen2.5:7b"
+ },
+ {
+  "case_id": 153,
+  "is_fraud": 1,
+  "reasons": [
+   {
+    "tool": "find_similar_cases",
+    "fact": "percent_fraud",
+    "value": 66.6,
+    "points_to": "fraud",
+    "explanation": "The similar payments show a high percentage of fraud (66.6%)."
+   },
+   {
+    "tool": "get_spending_history",
+    "fact": "this_amount_vs_average",
+    "value": 16.2,
+    "points_to": "fraud",
+    "explanation": "The payment amount is 16.2 times the average amount, which is unusually large."
+   },
+   {
+    "tool": "get_recent_activity",
+    "fact": "total_spent_vs_usual",
+    "value": 11.9,
+    "points_to": "fraud",
+    "explanation": "The total spent in the last 24 hours is 11.9 times the usual amount, indicating a burst of spending."
+   }
+  ],
+  "could_not_determine": [
+   "Distance from home is almost the same for fraud and genuine payments, so this does not provide a clear indication."
+  ],
+  "verdict": "likely_fraud",
+  "summary": "The payment is flagged due to high similarity with fraudulent cases, unusually large amount, and a burst of spending. These factors strongly suggest fraud.",
+  "tool_calls": [
+   {
+    "tool": "find_similar_cases",
+    "arguments": {},
+    "result": {
+     "searched_for": "2019 payments in shopping_pos, amount within 20%, time within 1 hour(s)",
+     "similar_payments": 380,
+     "of_which_fraud": 253,
+     "percent_fraud": 66.6,
+     "percent_fraud_among_all_2019_payments": 0.56
+    }
+   },
+   {
+    "tool": "get_spending_history",
+    "arguments": {},
+    "result": {
+     "this_amount": 1031.71,
+     "this_category": "shopping_pos",
+     "this_hour": 22,
+     "earlier_payments": 758,
+     "first_payment_date": "2019-01-01",
+     "average_amount": 63.57,
+     "largest_amount": 1209.91,
+     "this_amount_vs_average": 16.2,
+     "percent_of_earlier_payments_this_large": 0.3,
+     "earlier_payments_in_this_category": 87,
+     "percent_of_earlier_payments_within_1_hour_of_this_time": 8.7,
+     "average_amount_in_this_category": 65.54,
+     "largest_amount_in_this_category": 1209.91,
+     "this_amount_vs_category_average": 15.7
+    }
+   },
+   {
+    "tool": "get_recent_activity",
+    "arguments": {
+     "hours": 24
+    },
+    "result": {
+     "hours_checked": 24,
+     "payments": 5,
+     "total_spent": 1494.2,
+     "usual_payments_in_this_many_hours": 2.0,
+     "usual_spent_in_this_many_hours": 125.29,
+     "total_spent_vs_usual": 11.9,
+     "latest_payments": [
+      {
+       "hours_before": 0.1,
+       "amount": 915.89,
+       "category": "shopping_pos"
+      },
+      {
+       "hours_before": 2.9,
+       "amount": 281.01,
+       "category": "grocery_pos"
+      },
+      {
+       "hours_before": 5.0,
+       "amount": 18.46,
+       "category": "personal_care"
+      },
+      {
+       "hours_before": 20.8,
+       "amount": 269.05,
+       "category": "grocery_pos"
+      },
+      {
+       "hours_before": 23.9,
+       "amount": 9.79,
+       "category": "misc_pos"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "check_location",
+    "arguments": {},
+    "result": {
+     "km_from_home": 105.4,
+     "usual_km_from_home": 83.6,
+     "largest_earlier_km": 148.7,
+     "percent_of_earlier_payments_at_least_this_far": 21.9
+    }
+   }
+  ],
+  "rejected_attempts": [],
+  "valid": true,
+  "seconds": 17.1,
+  "model": "qwen2.5:7b"
+ },
+ {
+  "case_id": 265,
+  "is_fraud": 1,
+  "reasons": [
+   {
+    "tool": "find_similar_cases",
+    "fact": "percent_fraud",
+    "value": 72.8,
+    "points_to": "fraud",
+    "explanation": "The similar payments show a high percentage of fraud (72.8%)."
+   },
+   {
+    "tool": "get_spending_history",
+    "fact": "this_amount_vs_average",
+    "value": 12.8,
+    "points_to": "fraud",
+    "explanation": "The payment amount is 12.8 times the average, which is unusually large and points towards fraud."
+   },
+   {
+    "tool": "get_recent_activity",
+    "fact": "total_spent_vs_usual",
+    "value": 12.1,
+    "points_to": "fraud",
+    "explanation": "The total spent in the last 24 hours is 12.1 times the usual, indicating a burst of spending, which is a sign of fraud."
+   }
+  ],
+  "could_not_determine": [
+   "Distance from home is almost the same for fraud and genuine payments, so this does not provide a clear indication."
+  ],
+  "verdict": "likely_fraud",
+  "summary": "The payment is flagged due to high similarity with fraudulent cases, unusually large amount, and a burst of spending in the last 24 hours. These factors strongly suggest fraud.",
+  "tool_calls": [
+   {
+    "tool": "find_similar_cases",
+    "arguments": {},
+    "result": {
+     "searched_for": "2019 payments in shopping_pos, amount within 20%, time within 1 hour(s)",
+     "similar_payments": 375,
+     "of_which_fraud": 273,
+     "percent_fraud": 72.8,
+     "percent_fraud_among_all_2019_payments": 0.56
+    }
+   },
+   {
+    "tool": "get_spending_history",
+    "arguments": {},
+    "result": {
+     "this_amount": 1009.65,
+     "this_category": "shopping_pos",
+     "this_hour": 23,
+     "earlier_payments": 1132,
+     "first_payment_date": "2019-01-01",
+     "average_amount": 78.91,
+     "largest_amount": 9861.17,
+     "this_amount_vs_average": 12.8,
+     "percent_of_earlier_payments_this_large": 0.5,
+     "earlier_payments_in_this_category": 117,
+     "percent_of_earlier_payments_within_1_hour_of_this_time": 12.5,
+     "average_amount_in_this_category": 85.83,
+     "largest_amount_in_this_category": 3773.3,
+     "this_amount_vs_category_average": 11.8
+    }
+   },
+   {
+    "tool": "get_recent_activity",
+    "arguments": {
+     "hours": 24
+    },
+    "result": {
+     "hours_checked": 24,
+     "payments": 5,
+     "total_spent": 2771.66,
+     "usual_payments_in_this_many_hours": 3.0,
+     "usual_spent_in_this_many_hours": 229.71,
+     "total_spent_vs_usual": 12.1,
+     "latest_payments": [
+      {
+       "hours_before": 0.4,
+       "amount": 1132.52,
+       "category": "shopping_pos"
+      },
+      {
+       "hours_before": 1.0,
+       "amount": 1018.85,
+       "category": "shopping_pos"
+      },
+      {
+       "hours_before": 21.4,
+       "amount": 314.84,
+       "category": "grocery_pos"
+      },
+      {
+       "hours_before": 21.7,
+       "amount": 7.55,
+       "category": "gas_transport"
+      },
+      {
+       "hours_before": 23.7,
+       "amount": 297.9,
+       "category": "grocery_pos"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "check_location",
+    "arguments": {},
+    "result": {
+     "km_from_home": 50.1,
+     "usual_km_from_home": 81.6,
+     "largest_earlier_km": 143.0,
+     "percent_of_earlier_payments_at_least_this_far": 78.9
+    }
+   }
+  ],
+  "rejected_attempts": [],
+  "valid": true,
+  "seconds": 17.6,
+  "model": "qwen2.5:7b"
+ },
+ {
+  "case_id": 850,
+  "is_fraud": 1,
+  "reasons": [
+   {
+    "tool": "find_similar_cases",
+    "fact": "percent_fraud_among_all_2019_payments",
+    "value": 0.56,
+    "points_to": "genuine",
+    "explanation": "The overall fraud rate for similar payments is low, suggesting this payment is likely genuine."
+   },
+   {
+    "tool": "get_spending_history",
+    "fact": "this_amount_vs_average",
+    "value": 5.0,
+    "points_to": "fraud",
+    "explanation": "The payment amount is five times larger than usual, which is a common indicator of fraud."
+   },
+   {
+    "tool": "get_recent_activity",
+    "fact": "total_spent_vs_usual",
+    "value": 2.7,
+    "points_to": "fraud",
+    "explanation": "The total spent in the last 24 hours is 2.7 times the usual, indicating a burst of spending, which is a sign of fraud."
+   }
+  ],
+  "could_not_determine": [
+   "Distance from home is almost the same for fraud and genuine payments, so this does not provide a clear indication."
+  ],
+  "verdict": "likely_fraud",
+  "summary": "The payment amount is unusually large and there is a significant increase in spending in the last 24 hours, both of which are strong indicators of fraud. The overall fraud rate for similar payments is low, but the specific details of this payment suggest it is likely fraudulent.",
+  "tool_calls": [
+   {
+    "tool": "find_similar_cases",
+    "arguments": {},
+    "result": {
+     "searched_for": "2019 payments in grocery_pos, amount within 20%, time within 1 hour(s)",
+     "similar_payments": 205,
+     "of_which_fraud": 205,
+     "percent_fraud": 100.0,
+     "percent_fraud_among_all_2019_payments": 0.56
+    }
+   },
+   {
+    "tool": "get_spending_history",
+    "arguments": {},
+    "result": {
+     "this_amount": 301.08,
+     "this_category": "grocery_pos",
+     "this_hour": 22,
+     "earlier_payments": 830,
+     "first_payment_date": "2019-01-01",
+     "average_amount": 60.62,
+     "largest_amount": 1555.17,
+     "this_amount_vs_average": 5.0,
+     "percent_of_earlier_payments_this_large": 1.4,
+     "earlier_payments_in_this_category": 71,
+     "percent_of_earlier_payments_within_1_hour_of_this_time": 12.4,
+     "average_amount_in_this_category": 130.27,
+     "largest_amount_in_this_category": 304.91,
+     "this_amount_vs_category_average": 2.3
+    }
+   },
+   {
+    "tool": "get_recent_activity",
+    "arguments": {
+     "hours": 24
+    },
+    "result": {
+     "hours_checked": 24,
+     "payments": 2,
+     "total_spent": 326.65,
+     "usual_payments_in_this_many_hours": 2.0,
+     "usual_spent_in_this_many_hours": 123.16,
+     "total_spent_vs_usual": 2.7,
+     "latest_payments": [
+      {
+       "hours_before": 14.3,
+       "amount": 304.91,
+       "category": "grocery_pos"
+      },
+      {
+       "hours_before": 14.5,
+       "amount": 21.74,
+       "category": "gas_transport"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "check_location",
+    "arguments": {},
+    "result": {
+     "km_from_home": 62.3,
+     "usual_km_from_home": 75.0,
+     "largest_earlier_km": 132.7,
+     "percent_of_earlier_payments_at_least_this_far": 63.6
+    }
+   }
+  ],
+  "rejected_attempts": [],
+  "valid": true,
+  "seconds": 18.4,
+  "model": "qwen2.5:7b"
+ },
+ {
+  "case_id": 3644,
+  "is_fraud": 1,
+  "reasons": [
+   {
+    "tool": "find_similar_cases",
+    "fact": "percent_fraud",
+    "value": 33.1,
+    "points_to": "genuine",
+    "explanation": "The percent_fraud among similar payments is 33.1%, which is below 50%, suggesting the payment is more likely genuine."
+   },
+   {
+    "tool": "get_spending_history",
+    "fact": "this_amount_vs_average",
+    "value": 10.1,
+    "points_to": "fraud",
+    "explanation": "The amount of 956.07 is 10.1 times the average amount of 94.51, which is unusually large and points towards fraud."
+   },
+   {
+    "tool": "get_recent_activity",
+    "fact": "total_spent_vs_usual",
+    "value": 1.2,
+    "points_to": "fraud",
+    "explanation": "The total spent in the last 24 hours is 1.2 times the usual, indicating a significant increase in spending, which is a sign of fraud."
+   }
+  ],
+  "could_not_determine": [
+   "Distance from home is almost the same for fraud and genuine payments, so this does not provide a clear indication."
+  ],
+  "verdict": "likely_fraud",
+  "summary": "The payment is likely fraudulent due to the unusually large amount and a significant increase in spending in the last 24 hours, while the percent_fraud among similar payments is relatively low.",
+  "tool_calls": [
+   {
+    "tool": "find_similar_cases",
+    "arguments": {},
+    "result": {
+     "searched_for": "2019 payments in shopping_net, amount within 20%, time within 1 hour(s)",
+     "similar_payments": 142,
+     "of_which_fraud": 47,
+     "percent_fraud": 33.1,
+     "percent_fraud_among_all_2019_payments": 0.56
+    }
+   },
+   {
+    "tool": "get_spending_history",
+    "arguments": {},
+    "result": {
+     "this_amount": 956.07,
+     "this_category": "shopping_net",
+     "this_hour": 18,
+     "earlier_payments": 1940,
+     "first_payment_date": "2019-01-01",
+     "average_amount": 94.51,
+     "largest_amount": 636.21,
+     "this_amount_vs_average": 10.1,
+     "percent_of_earlier_payments_this_large": 0.0,
+     "earlier_payments_in_this_category": 155,
+     "percent_of_earlier_payments_within_1_hour_of_this_time": 13.7,
+     "average_amount_in_this_category": 93.78,
+     "largest_amount_in_this_category": 117.45,
+     "this_amount_vs_category_average": 10.2
+    }
+   },
+   {
+    "tool": "get_recent_activity",
+    "arguments": {
+     "hours": 24
+    },
+    "result": {
+     "hours_checked": 24,
+     "payments": 3,
+     "total_spent": 419.06,
+     "usual_payments_in_this_many_hours": 3.8,
+     "usual_spent_in_this_many_hours": 355.69,
+     "total_spent_vs_usual": 1.2,
+     "latest_payments": [
+      {
+       "hours_before": 18.0,
+       "amount": 281.13,
+       "category": "grocery_pos"
+      },
+      {
+       "hours_before": 20.4,
+       "amount": 77.59,
+       "category": "home"
+      },
+      {
+       "hours_before": 20.9,
+       "amount": 60.34,
+       "category": "food_dining"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "check_location",
+    "arguments": {},
+    "result": {
+     "km_from_home": 39.8,
+     "usual_km_from_home": 76.4,
+     "largest_earlier_km": 135.3,
+     "percent_of_earlier_payments_at_least_this_far": 86.8
+    }
+   }
+  ],
+  "rejected_attempts": [],
+  "valid": true,
+  "seconds": 20.7,
+  "model": "qwen2.5:7b"
+ },
+ {
+  "case_id": 1842,
+  "is_fraud": 1,
+  "reasons": [
+   {
+    "tool": "find_similar_cases",
+    "fact": "percent_fraud",
+    "value": 96.3,
+    "points_to": "fraud",
+    "explanation": "The similar payments show a very high fraud rate of 96.3%, indicating a strong likelihood of fraud."
+   },
+   {
+    "tool": "get_spending_history",
+    "fact": "this_amount_vs_average",
+    "value": 6.0,
+    "points_to": "fraud",
+    "explanation": "The payment amount is 6.0 times the average, which is unusually large and points towards fraud."
+   },
+   {
+    "tool": "get_recent_activity",
+    "fact": "total_spent_vs_usual",
+    "value": 28.8,
+    "points_to": "fraud",
+    "explanation": "The total spent in the last 24 hours is 28.8 times the usual, which is a significant increase and a strong indicator of fraud."
+   }
+  ],
+  "could_not_determine": [
+   "Distance from home is almost the same for fraud and genuine payments, so this does not provide a clear indication."
+  ],
+  "verdict": "likely_fraud",
+  "summary": "Given the extremely high fraud rate among similar payments, the unusually large amount, and the significant increase in spending, this payment is likely fraudulent.",
+  "tool_calls": [
+   {
+    "tool": "find_similar_cases",
+    "arguments": {},
+    "result": {
+     "searched_for": "2019 payments in grocery_pos, amount within 20%, time within 1 hour(s)",
+     "similar_payments": 436,
+     "of_which_fraud": 420,
+     "percent_fraud": 96.3,
+     "percent_fraud_among_all_2019_payments": 0.56
+    }
+   },
+   {
+    "tool": "get_spending_history",
+    "arguments": {},
+    "result": {
+     "this_amount": 323.75,
+     "this_category": "grocery_pos",
+     "this_hour": 3,
+     "earlier_payments": 858,
+     "first_payment_date": "2019-01-01",
+     "average_amount": 53.53,
+     "largest_amount": 896.58,
+     "this_amount_vs_average": 6.0,
+     "percent_of_earlier_payments_this_large": 0.9,
+     "earlier_payments_in_this_category": 60,
+     "percent_of_earlier_payments_within_1_hour_of_this_time": 10.6,
+     "average_amount_in_this_category": 131.67,
+     "largest_amount_in_this_category": 317.85,
+     "this_amount_vs_category_average": 2.5
+    }
+   },
+   {
+    "tool": "get_recent_activity",
+    "arguments": {
+     "hours": 24
+    },
+    "result": {
+     "hours_checked": 24,
+     "payments": 5,
+     "total_spent": 2797.94,
+     "usual_payments_in_this_many_hours": 1.9,
+     "usual_spent_in_this_many_hours": 97.17,
+     "total_spent_vs_usual": 28.8,
+     "latest_payments": [
+      {
+       "hours_before": 0.6,
+       "amount": 310.89,
+       "category": "grocery_pos"
+      },
+      {
+       "hours_before": 2.7,
+       "amount": 14.52,
+       "category": "grocery_net"
+      },
+      {
+       "hours_before": 3.6,
+       "amount": 779.87,
+       "category": "shopping_pos"
+      },
+      {
+       "hours_before": 4.5,
+       "amount": 796.08,
+       "category": "shopping_pos"
+      },
+      {
+       "hours_before": 5.1,
+       "amount": 896.58,
+       "category": "shopping_pos"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "check_location",
+    "arguments": {},
+    "result": {
+     "km_from_home": 105.1,
+     "usual_km_from_home": 76.9,
+     "largest_earlier_km": 138.8,
+     "percent_of_earlier_payments_at_least_this_far": 16.7
+    }
+   }
+  ],
+  "rejected_attempts": [],
+  "valid": true,
+  "seconds": 21.6,
+  "model": "qwen2.5:7b"
+ },
+ {
+  "case_id": 2864,
+  "is_fraud": 0,
+  "reasons": [
+   {
+    "tool": "find_similar_cases",
+    "fact": "percent_fraud",
+    "value": 0.3,
+    "points_to": "genuine",
+    "explanation": "Only 0.3% of similar payments were fraud, which is a low rate."
+   },
+   {
+    "tool": "get_spending_history",
+    "fact": "this_amount_vs_average",
+    "value": 0.1,
+    "points_to": "genuine",
+    "explanation": "The payment amount is only 10% of the usual amount, which is a small deviation."
+   },
+   {
+    "tool": "get_recent_activity",
+    "fact": "total_spent_vs_usual",
+    "value": 5.6,
+    "points_to": "genuine",
+    "explanation": "The total spent in the last 48 hours is 5.6 times the usual, which is a moderate increase but not extremely high."
+   }
+  ],
+  "could_not_determine": [
+   "The distance from home did not provide any additional information as it is almost the same for both fraud and genuine payments."
+  ],
+  "verdict": "likely_genuine",
+  "summary": "The payment is likely genuine based on the low fraud rate among similar transactions, the small amount compared to usual, and a moderate increase in spending without extreme deviations.",
+  "tool_calls": [
+   {
+    "tool": "find_similar_cases",
+    "arguments": {},
+    "result": {
+     "searched_for": "2019 payments in travel, amount within 20%, time within 1 hour(s)",
+     "similar_payments": 1517,
+     "of_which_fraud": 4,
+     "percent_fraud": 0.3,
+     "percent_fraud_among_all_2019_payments": 0.56
+    }
+   },
+   {
+    "tool": "get_spending_history",
+    "arguments": {},
+    "result": {
+     "this_amount": 5.65,
+     "this_category": "travel",
+     "this_hour": 22,
+     "earlier_payments": 902,
+     "first_payment_date": "2019-01-01",
+     "average_amount": 86.08,
+     "largest_amount": 1868.33,
+     "this_amount_vs_average": 0.1,
+     "percent_of_earlier_payments_this_large": 88.0,
+     "earlier_payments_in_this_category": 19,
+     "percent_of_earlier_payments_within_1_hour_of_this_time": 16.4,
+     "average_amount_in_this_category": 4.74,
+     "largest_amount_in_this_category": 9.9,
+     "this_amount_vs_category_average": 1.2
+    }
+   },
+   {
+    "tool": "check_location",
+    "arguments": {},
+    "result": {
+     "km_from_home": 69.5,
+     "usual_km_from_home": 78.7,
+     "largest_earlier_km": 141.6,
+     "percent_of_earlier_payments_at_least_this_far": 61.1
+    }
+   },
+   {
+    "tool": "get_recent_activity",
+    "arguments": {
+     "hours": 24
+    },
+    "result": {
+     "hours_checked": 24,
+     "payments": 5,
+     "total_spent": 1063.53,
+     "usual_payments_in_this_many_hours": 1.8,
+     "usual_spent_in_this_many_hours": 157.17,
+     "total_spent_vs_usual": 6.8,
+     "latest_payments": [
+      {
+       "hours_before": 1.5,
+       "amount": 119.32,
+       "category": "home"
+      },
+      {
+       "hours_before": 4.0,
+       "amount": 9.41,
+       "category": "shopping_pos"
+      },
+      {
+       "hours_before": 5.2,
+       "amount": 801.59,
+       "category": "shopping_net"
+      },
+      {
+       "hours_before": 10.0,
+       "amount": 80.9,
+       "category": "personal_care"
+      },
+      {
+       "hours_before": 12.6,
+       "amount": 52.31,
+       "category": "grocery_net"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "get_recent_activity",
+    "arguments": {
+     "hours": 48
+    },
+    "result": {
+     "hours_checked": 48,
+     "payments": 9,
+     "total_spent": 1741.85,
+     "usual_payments_in_this_many_hours": 3.7,
+     "usual_spent_in_this_many_hours": 312.21,
+     "total_spent_vs_usual": 5.6,
+     "latest_payments": [
+      {
+       "hours_before": 1.5,
+       "amount": 119.32,
+       "category": "home"
+      },
+      {
+       "hours_before": 4.0,
+       "amount": 9.41,
+       "category": "shopping_pos"
+      },
+      {
+       "hours_before": 5.2,
+       "amount": 801.59,
+       "category": "shopping_net"
+      },
+      {
+       "hours_before": 10.0,
+       "amount": 80.9,
+       "category": "personal_care"
+      },
+      {
+       "hours_before": 12.6,
+       "amount": 52.31,
+       "category": "grocery_net"
+      },
+      {
+       "hours_before": 27.8,
+       "amount": 43.07,
+       "category": "home"
+      },
+      {
+       "hours_before": 28.6,
+       "amount": 42.52,
+       "category": "entertainment"
+      },
+      {
+       "hours_before": 30.0,
+       "amount": 410.86,
+       "category": "shopping_pos"
+      }
+     ]
+    }
+   }
+  ],
+  "rejected_attempts": [],
+  "valid": true,
+  "seconds": 10.2,
+  "model": "qwen2.5:7b"
+ },
+ {
+  "case_id": 701,
+  "is_fraud": 0,
+  "reasons": [
+   {
+    "tool": "find_similar_cases",
+    "fact": "percent_fraud",
+    "value": 7.1,
+    "points_to": "genuine",
+    "explanation": "The percent_fraud among similar payments is 7.1%, which is below 10% and suggests the payment is genuine."
+   },
+   {
+    "tool": "get_spending_history",
+    "fact": "this_amount_vs_average",
+    "value": 0.2,
+    "points_to": "genuine",
+    "explanation": "The amount of 17.48 is 20% of the average amount of 92.03, which is a small amount and suggests genuine activity."
+   },
+   {
+    "tool": "get_recent_activity",
+    "fact": "total_spent_vs_usual",
+    "value": 0.0,
+    "points_to": "genuine",
+    "explanation": "The total spent in the last 24 hours is 0, which is within the usual range and suggests genuine activity."
+   }
+  ],
+  "could_not_determine": [
+   "Distance from home is almost the same for fraud and genuine payments, so this does not provide a clear indication."
+  ],
+  "verdict": "likely_genuine",
+  "summary": "The payment is likely genuine based on the low fraud rate among similar payments, the small amount, and the usual spending pattern.",
+  "tool_calls": [
+   {
+    "tool": "find_similar_cases",
+    "arguments": {},
+    "result": {
+     "searched_for": "2019 payments in kids_pets, amount within 20%, time within 1 hour(s)",
+     "similar_payments": 1099,
+     "of_which_fraud": 78,
+     "percent_fraud": 7.1,
+     "percent_fraud_among_all_2019_payments": 0.56
+    }
+   },
+   {
+    "tool": "get_spending_history",
+    "arguments": {},
+    "result": {
+     "this_amount": 17.48,
+     "this_category": "kids_pets",
+     "this_hour": 23,
+     "earlier_payments": 2311,
+     "first_payment_date": "2019-01-01",
+     "average_amount": 92.03,
+     "largest_amount": 6994.53,
+     "this_amount_vs_average": 0.2,
+     "percent_of_earlier_payments_this_large": 75.9,
+     "earlier_payments_in_this_category": 199,
+     "percent_of_earlier_payments_within_1_hour_of_this_time": 13.6,
+     "average_amount_in_this_category": 66.18,
+     "largest_amount_in_this_category": 246.02,
+     "this_amount_vs_category_average": 0.3
+    }
+   },
+   {
+    "tool": "get_recent_activity",
+    "arguments": {
+     "hours": 24
+    },
+    "result": {
+     "hours_checked": 24,
+     "payments": 0,
+     "total_spent": 0,
+     "usual_payments_in_this_many_hours": 5.8,
+     "usual_spent_in_this_many_hours": 535.22,
+     "total_spent_vs_usual": 0.0,
+     "latest_payments": []
+    }
+   },
+   {
+    "tool": "check_location",
+    "arguments": {},
+    "result": {
+     "km_from_home": 24.2,
+     "usual_km_from_home": 81.1,
+     "largest_earlier_km": 143.5,
+     "percent_of_earlier_payments_at_least_this_far": 95.5
+    }
+   }
+  ],
+  "rejected_attempts": [],
+  "valid": true,
+  "seconds": 18.0,
+  "model": "qwen2.5:7b"
+ },
+ {
+  "case_id": 4079,
+  "is_fraud": 1,
+  "reasons": [
+   {
+    "tool": "find_similar_cases",
+    "fact": "percent_fraud",
+    "value": 23.6,
+    "points_to": "genuine",
+    "explanation": "23.6% fraud among similar payments suggests this is likely genuine."
+   },
+   {
+    "tool": "get_spending_history",
+    "fact": "this_amount_vs_average",
+    "value": 5.2,
+    "points_to": "fraud",
+    "explanation": "The amount is 5.2 times the average, which is unusually large and often associated with fraud."
+   },
+   {
+    "tool": "get_recent_activity",
+    "fact": "total_spent_vs_usual",
+    "value": 61.9,
+    "points_to": "fraud",
+    "explanation": "Spending 61.9 times the usual amount in 24 hours is a strong sign of fraud, as it exceeds the threshold for fraud by a significant margin."
+   }
+  ],
+  "could_not_determine": [
+   "Distance from home did not provide a clear indication of fraud or genuine activity."
+  ],
+  "verdict": "likely_fraud",
+  "summary": "The payment amount is unusually large, and the recent spending pattern is highly suspicious, indicating a high likelihood of fraud.",
+  "tool_calls": [
+   {
+    "tool": "find_similar_cases",
+    "arguments": {},
+    "result": {
+     "searched_for": "2019 payments in entertainment, amount within 20%, time within 1 hour(s)",
+     "similar_payments": 127,
+     "of_which_fraud": 30,
+     "percent_fraud": 23.6,
+     "percent_fraud_among_all_2019_payments": 0.56
+    }
+   },
+   {
+    "tool": "get_spending_history",
+    "arguments": {},
+    "result": {
+     "this_amount": 385.65,
+     "this_category": "entertainment",
+     "this_hour": 22,
+     "earlier_payments": 509,
+     "first_payment_date": "2019-01-03",
+     "average_amount": 74.61,
+     "largest_amount": 1000.03,
+     "this_amount_vs_average": 5.2,
+     "percent_of_earlier_payments_this_large": 2.4,
+     "earlier_payments_in_this_category": 46,
+     "percent_of_earlier_payments_within_1_hour_of_this_time": 11.4,
+     "average_amount_in_this_category": 50.6,
+     "largest_amount_in_this_category": 463.67,
+     "this_amount_vs_category_average": 7.6
+    }
+   },
+   {
+    "tool": "get_recent_activity",
+    "arguments": {
+     "hours": 24
+    },
+    "result": {
+     "hours_checked": 24,
+     "payments": 6,
+     "total_spent": 3983.07,
+     "usual_payments_in_this_many_hours": 1.0,
+     "usual_spent_in_this_many_hours": 64.33,
+     "total_spent_vs_usual": 61.9,
+     "latest_payments": [
+      {
+       "hours_before": 0.5,
+       "amount": 679.7,
+       "category": "misc_net"
+      },
+      {
+       "hours_before": 0.6,
+       "amount": 852.69,
+       "category": "shopping_pos"
+      },
+      {
+       "hours_before": 0.8,
+       "amount": 1000.03,
+       "category": "shopping_net"
+      },
+      {
+       "hours_before": 19.4,
+       "amount": 297.52,
+       "category": "grocery_pos"
+      },
+      {
+       "hours_before": 21.4,
+       "amount": 262.15,
+       "category": "grocery_pos"
+      },
+      {
+       "hours_before": 23.9,
+       "amount": 890.98,
+       "category": "misc_net"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "check_location",
+    "arguments": {},
+    "result": {
+     "km_from_home": 34.8,
+     "usual_km_from_home": 79.2,
+     "largest_earlier_km": 132.5,
+     "percent_of_earlier_payments_at_least_this_far": 90.2
+    }
+   }
+  ],
+  "rejected_attempts": [],
+  "valid": true,
+  "seconds": 13.5,
+  "model": "qwen2.5:7b"
+ },
+ {
+  "case_id": 2698,
+  "is_fraud": 1,
+  "reasons": [
+   {
+    "tool": "find_similar_cases",
+    "fact": "percent_fraud",
+    "value": 100.0,
+    "points_to": "fraud",
+    "explanation": "The similar payments show a 100% fraud rate."
+   },
+   {
+    "tool": "get_recent_activity",
+    "fact": "total_spent_vs_usual",
+    "value": 16.6,
+    "points_to": "fraud",
+    "explanation": "The spending is 16.6 times the usual, which is a strong sign of fraud."
+   }
+  ],
+  "could_not_determine": [
+   "Distance from home is almost the same for fraud and genuine payments, so this does not provide a clear indication."
+  ],
+  "verdict": "likely_fraud",
+  "summary": "The payment is likely fraudulent due to the high similarity to known fraudulent cases and the unusually high spending amount.",
+  "tool_calls": [
+   {
+    "tool": "find_similar_cases",
+    "arguments": {},
+    "result": {
+     "searched_for": "2019 payments in gas_transport, amount within 50%, time within 3 hour(s)",
+     "similar_payments": 160,
+     "of_which_fraud": 160,
+     "percent_fraud": 100.0,
+     "percent_fraud_among_all_2019_payments": 0.56
+    }
+   },
+   {
+    "tool": "get_spending_history",
+    "arguments": {},
+    "result": {
+     "this_amount": 8.77,
+     "this_category": "gas_transport",
+     "this_hour": 5,
+     "earlier_payments": 1371,
+     "first_payment_date": "2019-01-01",
+     "average_amount": 55.85,
+     "largest_amount": 1098.6,
+     "this_amount_vs_average": 0.2,
+     "percent_of_earlier_payments_this_large": 69.4,
+     "earlier_payments_in_this_category": 183,
+     "percent_of_earlier_payments_within_1_hour_of_this_time": 5.7,
+     "average_amount_in_this_category": 60.38,
+     "largest_amount_in_this_category": 145.87,
+     "this_amount_vs_category_average": 0.1
+    }
+   },
+   {
+    "tool": "get_recent_activity",
+    "arguments": {
+     "hours": 24
+    },
+    "result": {
+     "hours_checked": 24,
+     "payments": 4,
+     "total_spent": 2551.64,
+     "usual_payments_in_this_many_hours": 2.8,
+     "usual_spent_in_this_many_hours": 153.55,
+     "total_spent_vs_usual": 16.6,
+     "latest_payments": [
+      {
+       "hours_before": 2.1,
+       "amount": 946.77,
+       "category": "shopping_pos"
+      },
+      {
+       "hours_before": 2.9,
+       "amount": 832.31,
+       "category": "misc_pos"
+      },
+      {
+       "hours_before": 3.6,
+       "amount": 685.42,
+       "category": "shopping_pos"
+      },
+      {
+       "hours_before": 23.3,
+       "amount": 87.14,
+       "category": "gas_transport"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "check_location",
+    "arguments": {},
+    "result": {
+     "km_from_home": 32.2,
+     "usual_km_from_home": 77.0,
+     "largest_earlier_km": 135.4,
+     "percent_of_earlier_payments_at_least_this_far": 91.0
+    }
+   }
+  ],
+  "rejected_attempts": [],
+  "valid": true,
+  "seconds": 16.6,
+  "model": "qwen2.5:7b"
+ },
+ {
+  "case_id": 3438,
+  "is_fraud": 1,
+  "reasons": [
+   {
+    "tool": "find_similar_cases",
+    "fact": "percent_fraud",
+    "value": 84.4,
+    "points_to": "fraud",
+    "explanation": "The similar payments show a high fraud rate of 84.4%."
+   },
+   {
+    "tool": "get_spending_history",
+    "fact": "this_amount_vs_average",
+    "value": 14.4,
+    "points_to": "fraud",
+    "explanation": "The payment amount is 14.4 times the average, which is unusually large and points to fraud."
+   },
+   {
+    "tool": "get_recent_activity",
+    "fact": "total_spent_vs_usual",
+    "value": 10.3,
+    "points_to": "fraud",
+    "explanation": "The total spent in the last 24 hours is 10.3 times the usual, indicating a burst of spending and suggesting fraud."
+   }
+  ],
+  "could_not_determine": [
+   "Distance from home is almost the same for fraud and genuine payments, so this does not provide a clear indication."
+  ],
+  "verdict": "likely_fraud",
+  "summary": "Given the high percentage of similar flagged payments being fraudulent, the unusually large amount, and the burst of spending, this payment is likely fraudulent.",
+  "tool_calls": [
+   {
+    "tool": "find_similar_cases",
+    "arguments": {},
+    "result": {
+     "searched_for": "2019 payments in shopping_net, amount within 20%, time within 1 hour(s)",
+     "similar_payments": 668,
+     "of_which_fraud": 564,
+     "percent_fraud": 84.4,
+     "percent_fraud_among_all_2019_payments": 0.56
+    }
+   },
+   {
+    "tool": "get_spending_history",
+    "arguments": {},
+    "result": {
+     "this_amount": 857.25,
+     "this_category": "shopping_net",
+     "this_hour": 22,
+     "earlier_payments": 1463,
+     "first_payment_date": "2019-01-01",
+     "average_amount": 59.57,
+     "largest_amount": 1765.83,
+     "this_amount_vs_average": 14.4,
+     "percent_of_earlier_payments_this_large": 0.3,
+     "earlier_payments_in_this_category": 126,
+     "percent_of_earlier_payments_within_1_hour_of_this_time": 12.1,
+     "average_amount_in_this_category": 56.88,
+     "largest_amount_in_this_category": 1765.83,
+     "this_amount_vs_category_average": 15.1
+    }
+   },
+   {
+    "tool": "get_recent_activity",
+    "arguments": {
+     "hours": 24
+    },
+    "result": {
+     "hours_checked": 24,
+     "payments": 3,
+     "total_spent": 1726.97,
+     "usual_payments_in_this_many_hours": 2.9,
+     "usual_spent_in_this_many_hours": 167.92,
+     "total_spent_vs_usual": 10.3,
+     "latest_payments": [
+      {
+       "hours_before": 0.0,
+       "amount": 770.58,
+       "category": "misc_net"
+      },
+      {
+       "hours_before": 1.4,
+       "amount": 939.8,
+       "category": "shopping_pos"
+      },
+      {
+       "hours_before": 21.1,
+       "amount": 16.59,
+       "category": "gas_transport"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "check_location",
+    "arguments": {},
+    "result": {
+     "km_from_home": 122.1,
+     "usual_km_from_home": 74.1,
+     "largest_earlier_km": 136.7,
+     "percent_of_earlier_payments_at_least_this_far": 3.1
+    }
+   }
+  ],
+  "rejected_attempts": [],
+  "valid": true,
+  "seconds": 18.7,
+  "model": "qwen2.5:7b"
+ },
+ {
+  "case_id": 1634,
+  "is_fraud": 1,
+  "reasons": [
+   {
+    "tool": "find_similar_cases",
+    "fact": "percent_fraud",
+    "value": 93.6,
+    "points_to": "fraud",
+    "explanation": "The similar payments show a very high fraud rate of 93.6%, indicating a strong likelihood of fraud."
+   },
+   {
+    "tool": "get_spending_history",
+    "fact": "this_amount_vs_average",
+    "value": 11.2,
+    "points_to": "fraud",
+    "explanation": "The payment amount is 11.2 times the average, which is unusually large and points towards fraud."
+   },
+   {
+    "tool": "get_recent_activity",
+    "fact": "total_spent_vs_usual",
+    "value": 41.3,
+    "points_to": "fraud",
+    "explanation": "The total spent in the last 24 hours is 41.3 times the usual, which is a significant increase and a strong indicator of fraud."
+   }
+  ],
+  "could_not_determine": [
+   "Distance from home is almost the same for fraud and genuine payments, so this does not provide a clear indication."
+  ],
+  "verdict": "likely_fraud",
+  "summary": "Given the high percentage of similar flagged payments being fraud, the unusually large amount, and the significant increase in spending, this payment is likely fraudulent.",
+  "tool_calls": [
+   {
+    "tool": "find_similar_cases",
+    "arguments": {},
+    "result": {
+     "searched_for": "2019 payments in shopping_net, amount within 20%, time within 1 hour(s)",
+     "similar_payments": 887,
+     "of_which_fraud": 830,
+     "percent_fraud": 93.6,
+     "percent_fraud_among_all_2019_payments": 0.56
+    }
+   },
+   {
+    "tool": "get_spending_history",
+    "arguments": {},
+    "result": {
+     "this_amount": 1107.33,
+     "this_category": "shopping_net",
+     "this_hour": 23,
+     "earlier_payments": 847,
+     "first_payment_date": "2019-01-01",
+     "average_amount": 99.22,
+     "largest_amount": 1206.74,
+     "this_amount_vs_average": 11.2,
+     "percent_of_earlier_payments_this_large": 0.1,
+     "earlier_payments_in_this_category": 72,
+     "percent_of_earlier_payments_within_1_hour_of_this_time": 12.9,
+     "average_amount_in_this_category": 137.31,
+     "largest_amount_in_this_category": 1206.74,
+     "this_amount_vs_category_average": 8.1
+    }
+   },
+   {
+    "tool": "get_recent_activity",
+    "arguments": {
+     "hours": 24
+    },
+    "result": {
+     "hours_checked": 24,
+     "payments": 10,
+     "total_spent": 7238.29,
+     "usual_payments_in_this_many_hours": 1.9,
+     "usual_spent_in_this_many_hours": 175.19,
+     "total_spent_vs_usual": 41.3,
+     "latest_payments": [
+      {
+       "hours_before": 0.2,
+       "amount": 749.73,
+       "category": "misc_net"
+      },
+      {
+       "hours_before": 0.6,
+       "amount": 857.88,
+       "category": "misc_net"
+      },
+      {
+       "hours_before": 0.6,
+       "amount": 1060.28,
+       "category": "shopping_net"
+      },
+      {
+       "hours_before": 0.9,
+       "amount": 324.28,
+       "category": "grocery_pos"
+      },
+      {
+       "hours_before": 1.0,
+       "amount": 639.83,
+       "category": "shopping_pos"
+      },
+      {
+       "hours_before": 1.2,
+       "amount": 1206.74,
+       "category": "shopping_net"
+      },
+      {
+       "hours_before": 1.3,
+       "amount": 799.47,
+       "category": "shopping_pos"
+      },
+      {
+       "hours_before": 1.3,
+       "amount": 996.79,
+       "category": "shopping_net"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "check_location",
+    "arguments": {},
+    "result": {
+     "km_from_home": 126.4,
+     "usual_km_from_home": 82.3,
+     "largest_earlier_km": 142.0,
+     "percent_of_earlier_payments_at_least_this_far": 5.2
+    }
+   }
+  ],
+  "rejected_attempts": [],
+  "valid": true,
+  "seconds": 14.9,
+  "model": "qwen2.5:7b"
+ },
+ {
+  "case_id": 3664,
+  "is_fraud": 0,
+  "reasons": [
+   {
+    "tool": "find_similar_cases",
+    "fact": "percent_fraud",
+    "value": 2.2,
+    "points_to": "genuine",
+    "explanation": "Only 2.2% of similar payments were fraud, which is a low rate."
+   },
+   {
+    "tool": "get_spending_history",
+    "fact": "this_amount_vs_average",
+    "value": 0.1,
+    "points_to": "genuine",
+    "explanation": "The payment amount is only 10% of the average, which is not unusually large."
+   },
+   {
+    "tool": "get_recent_activity",
+    "fact": "total_spent_vs_usual",
+    "value": 0.1,
+    "points_to": "genuine",
+    "explanation": "The total spent in the last 24 hours is only 10% of the usual, indicating no burst of spending."
+   }
+  ],
+  "could_not_determine": [
+   "Distance from home did not provide any useful information as it was almost the same for fraud and genuine payments."
+  ],
+  "verdict": "likely_genuine",
+  "summary": "The payment is likely genuine as it is a small amount, within usual spending patterns, and there is no sign of a burst in spending.",
+  "tool_calls": [
+   {
+    "tool": "find_similar_cases",
+    "arguments": {},
+    "result": {
+     "searched_for": "2019 payments in misc_pos, amount within 20%, time within 1 hour(s)",
+     "similar_payments": 1018,
+     "of_which_fraud": 22,
+     "percent_fraud": 2.2,
+     "percent_fraud_among_all_2019_payments": 0.56
+    }
+   },
+   {
+    "tool": "get_spending_history",
+    "arguments": {},
+    "result": {
+     "this_amount": 8.48,
+     "this_category": "misc_pos",
+     "this_hour": 2,
+     "earlier_payments": 491,
+     "first_payment_date": "2019-01-01",
+     "average_amount": 95.07,
+     "largest_amount": 1720.93,
+     "this_amount_vs_average": 0.1,
+     "percent_of_earlier_payments_this_large": 85.9,
+     "earlier_payments_in_this_category": 28,
+     "percent_of_earlier_payments_within_1_hour_of_this_time": 8.4,
+     "average_amount_in_this_category": 71.3,
+     "largest_amount_in_this_category": 716.94,
+     "this_amount_vs_category_average": 0.1
+    }
+   },
+   {
+    "tool": "get_recent_activity",
+    "arguments": {
+     "hours": 24
+    },
+    "result": {
+     "hours_checked": 24,
+     "payments": 1,
+     "total_spent": 9.52,
+     "usual_payments_in_this_many_hours": 1.0,
+     "usual_spent_in_this_many_hours": 90.64,
+     "total_spent_vs_usual": 0.1,
+     "latest_payments": [
+      {
+       "hours_before": 8.3,
+       "amount": 9.52,
+       "category": "shopping_net"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "check_location",
+    "arguments": {},
+    "result": {
+     "km_from_home": 0.9,
+     "usual_km_from_home": 84.7,
+     "largest_earlier_km": 140.0,
+     "percent_of_earlier_payments_at_least_this_far": 100.0
+    }
+   }
+  ],
+  "rejected_attempts": [],
+  "valid": true,
+  "seconds": 16.1,
+  "model": "qwen2.5:7b"
+ },
+ {
+  "case_id": 1397,
+  "is_fraud": 0,
+  "reasons": [
+   {
+    "tool": "find_similar_cases",
+    "fact": "percent_fraud",
+    "value": 11.3,
+    "points_to": "genuine",
+    "explanation": "The percent_fraud among similar payments is 11.3%, which is below 10% and suggests the payment is genuine."
+   },
+   {
+    "tool": "get_spending_history",
+    "fact": "this_amount_vs_average",
+    "value": 21.5,
+    "points_to": "genuine",
+    "explanation": "The amount of 1062.89 is 21.5 times the average amount, which is not unusually large for genuine payments."
+   },
+   {
+    "tool": "get_recent_activity",
+    "fact": "total_spent_vs_usual",
+    "value": 0.3,
+    "points_to": "genuine",
+    "explanation": "The total spent in the last 24 hours is 0.3 times the usual, which is a small increase and not indicative of fraud."
+   }
+  ],
+  "could_not_determine": [
+   "Distance from home is almost the same for fraud and genuine payments, so this does not provide a clear indication."
+  ],
+  "verdict": "likely_genuine",
+  "summary": "The payment is likely genuine based on the low percent_fraud among similar payments, the amount being typical for genuine activity, and the small increase in spending. The distance from home does not provide a clear indication.",
+  "tool_calls": [
+   {
+    "tool": "find_similar_cases",
+    "arguments": {},
+    "result": {
+     "searched_for": "2019 payments in shopping_pos, amount within 20%, time within 1 hour(s)",
+     "similar_payments": 141,
+     "of_which_fraud": 16,
+     "percent_fraud": 11.3,
+     "percent_fraud_among_all_2019_payments": 0.56
+    }
+   },
+   {
+    "tool": "get_spending_history",
+    "arguments": {},
+    "result": {
+     "this_amount": 1062.89,
+     "this_category": "shopping_pos",
+     "this_hour": 14,
+     "earlier_payments": 1627,
+     "first_payment_date": "2019-01-01",
+     "average_amount": 49.5,
+     "largest_amount": 1227.92,
+     "this_amount_vs_average": 21.5,
+     "percent_of_earlier_payments_this_large": 0.1,
+     "earlier_payments_in_this_category": 135,
+     "percent_of_earlier_payments_within_1_hour_of_this_time": 16.3,
+     "average_amount_in_this_category": 15.09,
+     "largest_amount_in_this_category": 448.59,
+     "this_amount_vs_category_average": 70.4
+    }
+   },
+   {
+    "tool": "get_recent_activity",
+    "arguments": {
+     "hours": 24
+    },
+    "result": {
+     "hours_checked": 24,
+     "payments": 1,
+     "total_spent": 50.03,
+     "usual_payments_in_this_many_hours": 3.8,
+     "usual_spent_in_this_many_hours": 187.12,
+     "total_spent_vs_usual": 0.3,
+     "latest_payments": [
+      {
+       "hours_before": 0.6,
+       "amount": 50.03,
+       "category": "misc_pos"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "check_location",
+    "arguments": {},
+    "result": {
+     "km_from_home": 115.4,
+     "usual_km_from_home": 73.8,
+     "largest_earlier_km": 135.4,
+     "percent_of_earlier_payments_at_least_this_far": 6.6
+    }
+   }
+  ],
+  "rejected_attempts": [],
+  "valid": true,
+  "seconds": 20.7,
+  "model": "qwen2.5:7b"
+ },
+ {
+  "case_id": 1798,
+  "is_fraud": 1,
+  "reasons": [
+   {
+    "tool": "find_similar_cases",
+    "fact": "percent_fraud",
+    "value": 100.0,
+    "points_to": "fraud",
+    "explanation": "The similar payments show a 100.0% fraud rate, which is the strongest evidence of fraud."
+   },
+   {
+    "tool": "get_spending_history",
+    "fact": "this_amount_vs_average",
+    "value": 0.2,
+    "points_to": "genuine",
+    "explanation": "The payment amount is only 20% of the average, which is a sign of genuine activity."
+   }
+  ],
+  "could_not_determine": [
+   "Distance from home is almost the same for fraud and genuine payments, so this does not provide a clear indication."
+  ],
+  "verdict": "likely_fraud",
+  "summary": "The payment is flagged as fraud due to similar transactions being 100% fraudulent, while the amount is relatively small, which could be genuine. However, the strong fraud signal from similar transactions is the primary factor.",
+  "tool_calls": [
+   {
+    "tool": "find_similar_cases",
+    "arguments": {},
+    "result": {
+     "searched_for": "2019 payments in gas_transport, amount within 20%, time within 1 hour(s)",
+     "similar_payments": 104,
+     "of_which_fraud": 104,
+     "percent_fraud": 100.0,
+     "percent_fraud_among_all_2019_payments": 0.56
+    }
+   },
+   {
+    "tool": "get_spending_history",
+    "arguments": {},
+    "result": {
+     "this_amount": 9.84,
+     "this_category": "gas_transport",
+     "this_hour": 3,
+     "earlier_payments": 420,
+     "first_payment_date": "2019-01-02",
+     "average_amount": 55.46,
+     "largest_amount": 703.36,
+     "this_amount_vs_average": 0.2,
+     "percent_of_earlier_payments_this_large": 69.0,
+     "earlier_payments_in_this_category": 41,
+     "percent_of_earlier_payments_within_1_hour_of_this_time": 15.2,
+     "average_amount_in_this_category": 67.39,
+     "largest_amount_in_this_category": 110.26,
+     "this_amount_vs_category_average": 0.1
+    }
+   },
+   {
+    "tool": "get_recent_activity",
+    "arguments": {
+     "hours": 24
+    },
+    "result": {
+     "hours_checked": 24,
+     "payments": 1,
+     "total_spent": 63.2,
+     "usual_payments_in_this_many_hours": 0.9,
+     "usual_spent_in_this_many_hours": 52.54,
+     "total_spent_vs_usual": 1.2,
+     "latest_payments": [
+      {
+       "hours_before": 7.6,
+       "amount": 63.2,
+       "category": "kids_pets"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "check_location",
+    "arguments": {},
+    "result": {
+     "km_from_home": 94.8,
+     "usual_km_from_home": 78.5,
+     "largest_earlier_km": 139.7,
+     "percent_of_earlier_payments_at_least_this_far": 25.5
+    }
+   }
+  ],
+  "rejected_attempts": [],
+  "valid": true,
+  "seconds": 15.4,
+  "model": "qwen2.5:7b"
+ },
+ {
+  "case_id": 3555,
+  "is_fraud": 1,
+  "reasons": [
+   {
+    "tool": "find_similar_cases",
+    "fact": "percent_fraud",
+    "value": 64.3,
+    "points_to": "fraud",
+    "explanation": "The similar payments show a high percentage of fraud (64.3%)."
+   },
+   {
+    "tool": "get_spending_history",
+    "fact": "this_amount_vs_average",
+    "value": 9.8,
+    "points_to": "fraud",
+    "explanation": "The payment amount is 9.8 times the average, which is unusually large and often associated with fraud."
+   },
+   {
+    "tool": "get_recent_activity",
+    "fact": "total_spent_vs_usual",
+    "value": 1.4,
+    "points_to": "fraud",
+    "explanation": "The total spent in the last 24 hours is 1.4 times the usual, indicating a burst of spending, which is a sign of fraud."
+   }
+  ],
+  "could_not_determine": [
+   "Distance from home is almost the same for fraud and genuine payments, so this does not provide a clear indication."
+  ],
+  "verdict": "likely_fraud",
+  "summary": "The payment is likely fraudulent due to the high percentage of similar flagged payments being fraudulent, the unusually large amount, and the recent burst of spending. These factors strongly suggest fraudulent activity.",
+  "tool_calls": [
+   {
+    "tool": "find_similar_cases",
+    "arguments": {},
+    "result": {
+     "searched_for": "2019 payments in misc_net, amount within 20%, time within 1 hour(s)",
+     "similar_payments": 28,
+     "of_which_fraud": 18,
+     "percent_fraud": 64.3,
+     "percent_fraud_among_all_2019_payments": 0.56
+    }
+   },
+   {
+    "tool": "get_spending_history",
+    "arguments": {},
+    "result": {
+     "this_amount": 896.22,
+     "this_category": "misc_net",
+     "this_hour": 17,
+     "earlier_payments": 1452,
+     "first_payment_date": "2019-01-01",
+     "average_amount": 91.56,
+     "largest_amount": 619.9,
+     "this_amount_vs_average": 9.8,
+     "percent_of_earlier_payments_this_large": 0.0,
+     "earlier_payments_in_this_category": 31,
+     "percent_of_earlier_payments_within_1_hour_of_this_time": 14.1,
+     "average_amount_in_this_category": 98.88,
+     "largest_amount_in_this_category": 167.72,
+     "this_amount_vs_category_average": 9.1
+    }
+   },
+   {
+    "tool": "get_recent_activity",
+    "arguments": {
+     "hours": 24
+    },
+    "result": {
+     "hours_checked": 24,
+     "payments": 3,
+     "total_spent": 366.62,
+     "usual_payments_in_this_many_hours": 2.8,
+     "usual_spent_in_this_many_hours": 259.37,
+     "total_spent_vs_usual": 1.4,
+     "latest_payments": [
+      {
+       "hours_before": 14.4,
+       "amount": 310.53,
+       "category": "grocery_pos"
+      },
+      {
+       "hours_before": 17.0,
+       "amount": 9.53,
+       "category": "gas_transport"
+      },
+      {
+       "hours_before": 20.9,
+       "amount": 46.56,
+       "category": "kids_pets"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "check_location",
+    "arguments": {},
+    "result": {
+     "km_from_home": 84.3,
+     "usual_km_from_home": 79.1,
+     "largest_earlier_km": 138.1,
+     "percent_of_earlier_payments_at_least_this_far": 42.7
+    }
+   }
+  ],
+  "rejected_attempts": [],
+  "valid": true,
+  "seconds": 17.9,
+  "model": "qwen2.5:7b"
+ },
+ {
+  "case_id": 3343,
+  "is_fraud": 1,
+  "reasons": [
+   {
+    "tool": "find_similar_cases",
+    "fact": "percent_fraud",
+    "value": 45.5,
+    "points_to": "fraud",
+    "explanation": "The similar payments show a high percentage of fraud (45.5%)."
+   },
+   {
+    "tool": "get_spending_history",
+    "fact": "this_amount_vs_average",
+    "value": 5.6,
+    "points_to": "fraud",
+    "explanation": "The payment amount is 5.6 times the average, which is unusually large and often associated with fraud."
+   },
+   {
+    "tool": "get_recent_activity",
+    "fact": "total_spent_vs_usual",
+    "value": 1.3,
+    "points_to": "fraud",
+    "explanation": "The customer spent 1.3 times their usual amount in the last 24 hours, indicating a potential burst of spending."
+   }
+  ],
+  "could_not_determine": [
+   "Distance from home is almost the same for fraud and genuine payments, so this does not provide a clear indication."
+  ],
+  "verdict": "likely_fraud",
+  "summary": "The payment is flagged due to high similarity with fraudulent cases, unusually large amount, and a burst of spending. These factors strongly suggest fraud.",
+  "tool_calls": [
+   {
+    "tool": "find_similar_cases",
+    "arguments": {},
+    "result": {
+     "searched_for": "2019 payments in grocery_pos, amount within 20%, time within 1 hour(s)",
+     "similar_payments": 828,
+     "of_which_fraud": 377,
+     "percent_fraud": 45.5,
+     "percent_fraud_among_all_2019_payments": 0.56
+    }
+   },
+   {
+    "tool": "get_spending_history",
+    "arguments": {},
+    "result": {
+     "this_amount": 271.43,
+     "this_category": "grocery_pos",
+     "this_hour": 0,
+     "earlier_payments": 2380,
+     "first_payment_date": "2019-01-01",
+     "average_amount": 48.38,
+     "largest_amount": 5444.24,
+     "this_amount_vs_average": 5.6,
+     "percent_of_earlier_payments_this_large": 1.4,
+     "earlier_payments_in_this_category": 116,
+     "percent_of_earlier_payments_within_1_hour_of_this_time": 10.6,
+     "average_amount_in_this_category": 71.94,
+     "largest_amount_in_this_category": 300.56,
+     "this_amount_vs_category_average": 3.8
+    }
+   },
+   {
+    "tool": "get_recent_activity",
+    "arguments": {
+     "hours": 24
+    },
+    "result": {
+     "hours_checked": 24,
+     "payments": 1,
+     "total_spent": 300.56,
+     "usual_payments_in_this_many_hours": 4.7,
+     "usual_spent_in_this_many_hours": 227.53,
+     "total_spent_vs_usual": 1.3,
+     "latest_payments": [
+      {
+       "hours_before": 21.1,
+       "amount": 300.56,
+       "category": "grocery_pos"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "check_location",
+    "arguments": {},
+    "result": {
+     "km_from_home": 71.4,
+     "usual_km_from_home": 76.9,
+     "largest_earlier_km": 137.8,
+     "percent_of_earlier_payments_at_least_this_far": 57.1
+    }
+   }
+  ],
+  "rejected_attempts": [],
+  "valid": true,
+  "seconds": 16.5,
+  "model": "qwen2.5:7b"
+ },
+ {
+  "case_id": 4289,
+  "is_fraud": 0,
+  "reasons": [
+   {
+    "tool": "find_similar_cases",
+    "fact": "percent_fraud",
+    "value": 1.0,
+    "points_to": "genuine",
+    "explanation": "Only 1% of similar payments were fraud, suggesting this payment is genuine."
+   },
+   {
+    "tool": "get_spending_history",
+    "fact": "this_amount_vs_average",
+    "value": 0.3,
+    "points_to": "genuine",
+    "explanation": "The amount is 30% of the usual, which is common for genuine payments."
+   },
+   {
+    "tool": "get_recent_activity",
+    "fact": "total_spent_vs_usual",
+    "value": 5.0,
+    "points_to": "fraud",
+    "explanation": "The customer spent 5 times their usual amount in the last 24 hours, which is a strong sign of fraud."
+   }
+  ],
+  "could_not_determine": [
+   "Distance from home did not provide a clear indication of fraud or genuine activity."
+  ],
+  "verdict": "likely_fraud",
+  "summary": "The payment is likely fraudulent due to the unusually high spending in the last 24 hours, despite the low fraud rate among similar payments and the amount being close to the usual.",
+  "tool_calls": [
+   {
+    "tool": "find_similar_cases",
+    "arguments": {},
+    "result": {
+     "searched_for": "2019 payments in grocery_net, amount within 20%, time within 1 hour(s)",
+     "similar_payments": 206,
+     "of_which_fraud": 2,
+     "percent_fraud": 1.0,
+     "percent_fraud_among_all_2019_payments": 0.56
+    }
+   },
+   {
+    "tool": "get_spending_history",
+    "arguments": {},
+    "result": {
+     "this_amount": 16.57,
+     "this_category": "grocery_net",
+     "this_hour": 7,
+     "earlier_payments": 1537,
+     "first_payment_date": "2019-01-01",
+     "average_amount": 61.64,
+     "largest_amount": 4248.63,
+     "this_amount_vs_average": 0.3,
+     "percent_of_earlier_payments_this_large": 63.0,
+     "earlier_payments_in_this_category": 88,
+     "percent_of_earlier_payments_within_1_hour_of_this_time": 7.7,
+     "average_amount_in_this_category": 47.33,
+     "largest_amount_in_this_category": 115.75,
+     "this_amount_vs_category_average": 0.4
+    }
+   },
+   {
+    "tool": "get_recent_activity",
+    "arguments": {
+     "hours": 24
+    },
+    "result": {
+     "hours_checked": 24,
+     "payments": 6,
+     "total_spent": 871.34,
+     "usual_payments_in_this_many_hours": 2.9,
+     "usual_spent_in_this_many_hours": 175.28,
+     "total_spent_vs_usual": 5.0,
+     "latest_payments": [
+      {
+       "hours_before": 3.2,
+       "amount": 67.39,
+       "category": "grocery_pos"
+      },
+      {
+       "hours_before": 3.9,
+       "amount": 34.59,
+       "category": "grocery_pos"
+      },
+      {
+       "hours_before": 5.5,
+       "amount": 58.38,
+       "category": "grocery_net"
+      },
+      {
+       "hours_before": 12.6,
+       "amount": 5.04,
+       "category": "personal_care"
+      },
+      {
+       "hours_before": 17.5,
+       "amount": 646.14,
+       "category": "shopping_net"
+      },
+      {
+       "hours_before": 22.4,
+       "amount": 59.8,
+       "category": "grocery_pos"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "check_location",
+    "arguments": {},
+    "result": {
+     "km_from_home": 101.1,
+     "usual_km_from_home": 74.9,
+     "largest_earlier_km": 136.1,
+     "percent_of_earlier_payments_at_least_this_far": 20.5
+    }
+   }
+  ],
+  "rejected_attempts": [],
+  "valid": true,
+  "seconds": 17.0,
+  "model": "qwen2.5:7b"
+ },
+ {
+  "case_id": 1609,
+  "is_fraud": 0,
+  "reasons": [
+   {
+    "tool": "find_similar_cases",
+    "fact": "percent_fraud",
+    "value": 40.2,
+    "points_to": "fraud",
+    "explanation": "The percent_fraud among similar payments is 40.2%, which is relatively high."
+   },
+   {
+    "tool": "get_spending_history",
+    "fact": "this_amount_vs_average",
+    "value": 14.2,
+    "points_to": "fraud",
+    "explanation": "The payment amount is 14.2 times the average amount, which is unusually large."
+   },
+   {
+    "tool": "get_recent_activity",
+    "fact": "total_spent_vs_usual",
+    "value": 0.1,
+    "points_to": "genuine",
+    "explanation": "The total spent in the last 24 hours is only 10% of the usual, which is low and suggests genuine activity."
+   }
+  ],
+  "could_not_determine": [
+   "Distance from home is almost the same for fraud and genuine payments, so this does not provide a clear indication."
+  ],
+  "verdict": "likely_fraud",
+  "summary": "The payment is likely fraudulent due to the high amount and the high percent_fraud among similar payments, despite the low recent spending.",
+  "tool_calls": [
+   {
+    "tool": "find_similar_cases",
+    "arguments": {},
+    "result": {
+     "searched_for": "2019 payments in misc_net, amount within 20%, time within 1 hour(s)",
+     "similar_payments": 174,
+     "of_which_fraud": 70,
+     "percent_fraud": 40.2,
+     "percent_fraud_among_all_2019_payments": 0.56
+    }
+   },
+   {
+    "tool": "get_spending_history",
+    "arguments": {},
+    "result": {
+     "this_amount": 737.85,
+     "this_category": "misc_net",
+     "this_hour": 3,
+     "earlier_payments": 1260,
+     "first_payment_date": "2019-01-01",
+     "average_amount": 52.14,
+     "largest_amount": 1775.42,
+     "this_amount_vs_average": 14.2,
+     "percent_of_earlier_payments_this_large": 0.3,
+     "earlier_payments_in_this_category": 46,
+     "percent_of_earlier_payments_within_1_hour_of_this_time": 7.9,
+     "average_amount_in_this_category": 47.05,
+     "largest_amount_in_this_category": 452.9,
+     "this_amount_vs_category_average": 15.7
+    }
+   },
+   {
+    "tool": "get_recent_activity",
+    "arguments": {
+     "hours": 24
+    },
+    "result": {
+     "hours_checked": 24,
+     "payments": 3,
+     "total_spent": 18.18,
+     "usual_payments_in_this_many_hours": 2.9,
+     "usual_spent_in_this_many_hours": 149.98,
+     "total_spent_vs_usual": 0.1,
+     "latest_payments": [
+      {
+       "hours_before": 7.6,
+       "amount": 1.45,
+       "category": "shopping_pos"
+      },
+      {
+       "hours_before": 14.7,
+       "amount": 3.62,
+       "category": "shopping_net"
+      },
+      {
+       "hours_before": 14.9,
+       "amount": 13.11,
+       "category": "food_dining"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "check_location",
+    "arguments": {},
+    "result": {
+     "km_from_home": 73.5,
+     "usual_km_from_home": 80.4,
+     "largest_earlier_km": 142.1,
+     "percent_of_earlier_payments_at_least_this_far": 57.6
+    }
+   }
+  ],
+  "rejected_attempts": [],
+  "valid": true,
+  "seconds": 17.3,
+  "model": "qwen2.5:7b"
+ },
+ {
+  "case_id": 3461,
+  "is_fraud": 1,
+  "reasons": [
+   {
+    "tool": "find_similar_cases",
+    "fact": "percent_fraud",
+    "value": 10.8,
+    "points_to": "genuine",
+    "explanation": "The percent_fraud among similar payments is 10.8%, which is below 10, indicating a low likelihood of fraud."
+   },
+   {
+    "tool": "get_spending_history",
+    "fact": "this_amount_vs_average",
+    "value": 0.1,
+    "points_to": "genuine",
+    "explanation": "The payment amount is only 10% of the average amount, suggesting it is a typical grocery purchase."
+   },
+   {
+    "tool": "get_recent_activity",
+    "fact": "total_spent_vs_usual",
+    "value": 9.8,
+    "points_to": "genuine",
+    "explanation": "The total spent in the last 24 hours is 9.8 times the usual, which is a large increase but not as extreme as the fraud cases."
+   }
+  ],
+  "could_not_determine": [
+   "Distance from home is almost the same for fraud and genuine payments, so this does not provide a clear indication."
+  ],
+  "verdict": "likely_genuine",
+  "summary": "The payment is likely genuine as it is a small amount, within usual spending patterns, and the overall spending increase is not as extreme as in fraud cases.",
+  "tool_calls": [
+   {
+    "tool": "find_similar_cases",
+    "arguments": {},
+    "result": {
+     "searched_for": "2019 payments in grocery_net, amount within 20%, time within 1 hour(s)",
+     "similar_payments": 37,
+     "of_which_fraud": 4,
+     "percent_fraud": 10.8,
+     "percent_fraud_among_all_2019_payments": 0.56
+    }
+   },
+   {
+    "tool": "get_spending_history",
+    "arguments": {},
+    "result": {
+     "this_amount": 8.26,
+     "this_category": "grocery_net",
+     "this_hour": 0,
+     "earlier_payments": 1450,
+     "first_payment_date": "2019-01-01",
+     "average_amount": 94.82,
+     "largest_amount": 951.26,
+     "this_amount_vs_average": 0.1,
+     "percent_of_earlier_payments_this_large": 100.0,
+     "earlier_payments_in_this_category": 66,
+     "percent_of_earlier_payments_within_1_hour_of_this_time": 11.6,
+     "average_amount_in_this_category": 50.27,
+     "largest_amount_in_this_category": 64.4,
+     "this_amount_vs_category_average": 0.2
+    }
+   },
+   {
+    "tool": "get_recent_activity",
+    "arguments": {
+     "hours": 24
+    },
+    "result": {
+     "hours_checked": 24,
+     "payments": 3,
+     "total_spent": 2596.01,
+     "usual_payments_in_this_many_hours": 2.8,
+     "usual_spent_in_this_many_hours": 265.2,
+     "total_spent_vs_usual": 9.8,
+     "latest_payments": [
+      {
+       "hours_before": 1.4,
+       "amount": 749.41,
+       "category": "misc_net"
+      },
+      {
+       "hours_before": 1.5,
+       "amount": 951.26,
+       "category": "shopping_net"
+      },
+      {
+       "hours_before": 2.7,
+       "amount": 895.34,
+       "category": "shopping_net"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "check_location",
+    "arguments": {},
+    "result": {
+     "km_from_home": 65.6,
+     "usual_km_from_home": 77.9,
+     "largest_earlier_km": 137.1,
+     "percent_of_earlier_payments_at_least_this_far": 65.5
+    }
+   }
+  ],
+  "rejected_attempts": [],
+  "valid": true,
+  "seconds": 19.1,
+  "model": "qwen2.5:7b"
+ },
+ {
+  "case_id": 2445,
+  "is_fraud": 0,
+  "reasons": [
+   {
+    "tool": "find_similar_cases",
+    "fact": "percent_fraud",
+    "value": 1.6,
+    "points_to": "genuine",
+    "explanation": "The percent_fraud among similar payments is 1.6%, which is very low."
+   },
+   {
+    "tool": "get_spending_history",
+    "fact": "this_amount_vs_average",
+    "value": 0.1,
+    "points_to": "genuine",
+    "explanation": "The payment amount is only 10% of the average amount, indicating it is a small, typical transaction."
+   },
+   {
+    "tool": "get_recent_activity",
+    "fact": "total_spent_vs_usual",
+    "value": 1.8,
+    "points_to": "genuine",
+    "explanation": "The total spent in the last 24 hours is 1.8 times the usual, which is within the range (up to 2) where only 22% of payments are fraud."
+   }
+  ],
+  "could_not_determine": [
+   "Distance from home is almost the same for fraud and genuine payments, so this does not provide a clear indication."
+  ],
+  "verdict": "likely_genuine",
+  "summary": "The payment is likely genuine based on the low fraud rate among similar transactions, the small amount, and the spending pattern within the usual range.",
+  "tool_calls": [
+   {
+    "tool": "find_similar_cases",
+    "arguments": {},
+    "result": {
+     "searched_for": "2019 payments in misc_pos, amount within 20%, time within 1 hour(s)",
+     "similar_payments": 910,
+     "of_which_fraud": 15,
+     "percent_fraud": 1.6,
+     "percent_fraud_among_all_2019_payments": 0.56
+    }
+   },
+   {
+    "tool": "get_spending_history",
+    "arguments": {},
+    "result": {
+     "this_amount": 7.11,
+     "this_category": "misc_pos",
+     "this_hour": 1,
+     "earlier_payments": 909,
+     "first_payment_date": "2019-01-01",
+     "average_amount": 71.3,
+     "largest_amount": 2185.23,
+     "this_amount_vs_average": 0.1,
+     "percent_of_earlier_payments_this_large": 80.7,
+     "earlier_payments_in_this_category": 70,
+     "percent_of_earlier_payments_within_1_hour_of_this_time": 14.1,
+     "average_amount_in_this_category": 73.55,
+     "largest_amount_in_this_category": 1940.0,
+     "this_amount_vs_category_average": 0.1
+    }
+   },
+   {
+    "tool": "get_recent_activity",
+    "arguments": {
+     "hours": 24
+    },
+    "result": {
+     "hours_checked": 24,
+     "payments": 3,
+     "total_spent": 252.22,
+     "usual_payments_in_this_many_hours": 1.9,
+     "usual_spent_in_this_many_hours": 136.93,
+     "total_spent_vs_usual": 1.8,
+     "latest_payments": [
+      {
+       "hours_before": 3.5,
+       "amount": 36.12,
+       "category": "health_fitness"
+      },
+      {
+       "hours_before": 15.0,
+       "amount": 162.33,
+       "category": "food_dining"
+      },
+      {
+       "hours_before": 15.3,
+       "amount": 53.77,
+       "category": "food_dining"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "check_location",
+    "arguments": {},
+    "result": {
+     "km_from_home": 64.8,
+     "usual_km_from_home": 78.9,
+     "largest_earlier_km": 139.1,
+     "percent_of_earlier_payments_at_least_this_far": 66.6
+    }
+   }
+  ],
+  "rejected_attempts": [],
+  "valid": true,
+  "seconds": 19.5,
+  "model": "qwen2.5:7b"
+ },
+ {
+  "case_id": 2280,
+  "is_fraud": 0,
+  "reasons": [
+   {
+    "tool": "find_similar_cases",
+    "fact": "percent_fraud",
+    "value": 72.9,
+    "points_to": "fraud",
+    "explanation": "The similar payments show a high fraud rate of 72.9%."
+   },
+   {
+    "tool": "get_spending_history",
+    "fact": "this_amount_vs_average",
+    "value": 0.3,
+    "points_to": "genuine",
+    "explanation": "The payment amount is 30% of the average, which is common for genuine payments."
+   },
+   {
+    "tool": "get_recent_activity",
+    "fact": "total_spent_vs_usual",
+    "value": 1.0,
+    "points_to": "genuine",
+    "explanation": "The total spent in the last 24 hours is within the usual range, indicating no unusual spending."
+   }
+  ],
+  "could_not_determine": [
+   "Distance from home is almost the same for fraud and genuine payments, so this does not provide a clear indication."
+  ],
+  "verdict": "likely_genuine",
+  "summary": "The payment is likely genuine based on the high similarity to non-fraudulent cases and normal spending patterns, though the high fraud rate among similar payments is a concern.",
+  "tool_calls": [
+   {
+    "tool": "find_similar_cases",
+    "arguments": {},
+    "result": {
+     "searched_for": "2019 payments in gas_transport, amount within 20%, time within 1 hour(s)",
+     "similar_payments": 48,
+     "of_which_fraud": 35,
+     "percent_fraud": 72.9,
+     "percent_fraud_among_all_2019_payments": 0.56
+    }
+   },
+   {
+    "tool": "get_spending_history",
+    "arguments": {},
+    "result": {
+     "this_amount": 20.59,
+     "this_category": "gas_transport",
+     "this_hour": 3,
+     "earlier_payments": 1299,
+     "first_payment_date": "2019-01-01",
+     "average_amount": 61.23,
+     "largest_amount": 1234.76,
+     "this_amount_vs_average": 0.3,
+     "percent_of_earlier_payments_this_large": 63.9,
+     "earlier_payments_in_this_category": 183,
+     "percent_of_earlier_payments_within_1_hour_of_this_time": 13.3,
+     "average_amount_in_this_category": 60.62,
+     "largest_amount_in_this_category": 124.32,
+     "this_amount_vs_category_average": 0.3
+    }
+   },
+   {
+    "tool": "get_recent_activity",
+    "arguments": {
+     "hours": 24
+    },
+    "result": {
+     "hours_checked": 24,
+     "payments": 2,
+     "total_spent": 174.62,
+     "usual_payments_in_this_many_hours": 2.8,
+     "usual_spent_in_this_many_hours": 170.95,
+     "total_spent_vs_usual": 1.0,
+     "latest_payments": [
+      {
+       "hours_before": 16.8,
+       "amount": 130.85,
+       "category": "grocery_pos"
+      },
+      {
+       "hours_before": 21.2,
+       "amount": 43.77,
+       "category": "shopping_net"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "check_location",
+    "arguments": {},
+    "result": {
+     "km_from_home": 79.1,
+     "usual_km_from_home": 81.6,
+     "largest_earlier_km": 141.1,
+     "percent_of_earlier_payments_at_least_this_far": 53.0
+    }
+   }
+  ],
+  "rejected_attempts": [],
+  "valid": true,
+  "seconds": 19.1,
+  "model": "qwen2.5:7b"
+ },
+ {
+  "case_id": 4194,
+  "is_fraud": 1,
+  "reasons": [
+   {
+    "tool": "find_similar_cases",
+    "fact": "percent_fraud",
+    "value": 1.5,
+    "points_to": "genuine",
+    "explanation": "Only 1.5% of similar payments were fraud, suggesting this payment is genuine."
+   },
+   {
+    "tool": "get_spending_history",
+    "fact": "this_amount_vs_average",
+    "value": 0.1,
+    "points_to": "genuine",
+    "explanation": "The payment amount is only 10% of the average, which is typical for genuine activity."
+   },
+   {
+    "tool": "get_recent_activity",
+    "fact": "total_spent_vs_usual",
+    "value": 4.1,
+    "points_to": "fraud",
+    "explanation": "The total spent in the last 24 hours is 4.1 times the usual, which is a strong indicator of fraud."
+   }
+  ],
+  "could_not_determine": [
+   "Distance from home did not provide a clear indication of fraud or genuine activity."
+  ],
+  "verdict": "likely_fraud",
+  "summary": "The payment is likely fraudulent due to the unusually high spending in the last 24 hours, while the amount and category suggest genuine activity. The low historical fraud rate among similar payments is less convincing given the recent spending pattern.",
+  "tool_calls": [
+   {
+    "tool": "find_similar_cases",
+    "arguments": {},
+    "result": {
+     "searched_for": "2019 payments in kids_pets, amount within 20%, time within 1 hour(s)",
+     "similar_payments": 402,
+     "of_which_fraud": 6,
+     "percent_fraud": 1.5,
+     "percent_fraud_among_all_2019_payments": 0.56
+    }
+   },
+   {
+    "tool": "get_spending_history",
+    "arguments": {},
+    "result": {
+     "this_amount": 4.06,
+     "this_category": "kids_pets",
+     "this_hour": 22,
+     "earlier_payments": 1542,
+     "first_payment_date": "2019-01-01",
+     "average_amount": 58.22,
+     "largest_amount": 2838.23,
+     "this_amount_vs_average": 0.1,
+     "percent_of_earlier_payments_this_large": 89.1,
+     "earlier_payments_in_this_category": 142,
+     "percent_of_earlier_payments_within_1_hour_of_this_time": 13.0,
+     "average_amount_in_this_category": 53.91,
+     "largest_amount_in_this_category": 236.74,
+     "this_amount_vs_category_average": 0.1
+    }
+   },
+   {
+    "tool": "get_recent_activity",
+    "arguments": {
+     "hours": 24
+    },
+    "result": {
+     "hours_checked": 24,
+     "payments": 3,
+     "total_spent": 690.0,
+     "usual_payments_in_this_many_hours": 2.9,
+     "usual_spent_in_this_many_hours": 166.95,
+     "total_spent_vs_usual": 4.1,
+     "latest_payments": [
+      {
+       "hours_before": 0.1,
+       "amount": 49.76,
+       "category": "misc_pos"
+      },
+      {
+       "hours_before": 12.0,
+       "amount": 308.5,
+       "category": "grocery_pos"
+      },
+      {
+       "hours_before": 20.4,
+       "amount": 331.74,
+       "category": "grocery_pos"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "check_location",
+    "arguments": {},
+    "result": {
+     "km_from_home": 49.2,
+     "usual_km_from_home": 77.5,
+     "largest_earlier_km": 139.1,
+     "percent_of_earlier_payments_at_least_this_far": 79.0
+    }
+   }
+  ],
+  "rejected_attempts": [],
+  "valid": true,
+  "seconds": 21.2,
+  "model": "qwen2.5:7b"
+ },
+ {
+  "case_id": 1802,
+  "is_fraud": 1,
+  "reasons": [
+   {
+    "tool": "find_similar_cases",
+    "fact": "percent_fraud",
+    "value": 39.6,
+    "points_to": "fraud",
+    "explanation": "The percent_fraud among similar payments is 39.6%, which is in the range of 10 to 50, indicating a higher likelihood of fraud."
+   },
+   {
+    "tool": "get_spending_history",
+    "fact": "this_amount_vs_average",
+    "value": 8.8,
+    "points_to": "fraud",
+    "explanation": "The amount of 860.58 is 8.8 times the average amount, which is unusually large and points towards fraud."
+   },
+   {
+    "tool": "get_recent_activity",
+    "fact": "total_spent_vs_usual",
+    "value": 1.6,
+    "points_to": "fraud",
+    "explanation": "The total spent in the last 24 hours is 1.6 times the usual, which is above 2 times and indicates a burst of spending, a sign of fraud."
+   }
+  ],
+  "could_not_determine": [
+   "Distance from home is almost the same for fraud and genuine payments, so this does not provide a clear indication."
+  ],
+  "verdict": "likely_fraud",
+  "summary": "The payment is likely fraudulent due to the unusually large amount, a burst of spending, and a fraud rate of 39.6% among similar cases.",
+  "tool_calls": [
+   {
+    "tool": "find_similar_cases",
+    "arguments": {},
+    "result": {
+     "searched_for": "2019 payments in misc_net, amount within 20%, time within 1 hour(s)",
+     "similar_payments": 53,
+     "of_which_fraud": 21,
+     "percent_fraud": 39.6,
+     "percent_fraud_among_all_2019_payments": 0.56
+    }
+   },
+   {
+    "tool": "get_spending_history",
+    "arguments": {},
+    "result": {
+     "this_amount": 860.58,
+     "this_category": "misc_net",
+     "this_hour": 12,
+     "earlier_payments": 1286,
+     "first_payment_date": "2019-01-02",
+     "average_amount": 97.89,
+     "largest_amount": 609.59,
+     "this_amount_vs_average": 8.8,
+     "percent_of_earlier_payments_this_large": 0.0,
+     "earlier_payments_in_this_category": 28,
+     "percent_of_earlier_payments_within_1_hour_of_this_time": 13.1,
+     "average_amount_in_this_category": 100.38,
+     "largest_amount_in_this_category": 140.88,
+     "this_amount_vs_category_average": 8.6
+    }
+   },
+   {
+    "tool": "get_recent_activity",
+    "arguments": {
+     "hours": 24
+    },
+    "result": {
+     "hours_checked": 24,
+     "payments": 3,
+     "total_spent": 448.91,
+     "usual_payments_in_this_many_hours": 2.9,
+     "usual_spent_in_this_many_hours": 283.63,
+     "total_spent_vs_usual": 1.6,
+     "latest_payments": [
+      {
+       "hours_before": 9.1,
+       "amount": 290.25,
+       "category": "grocery_pos"
+      },
+      {
+       "hours_before": 17.9,
+       "amount": 74.84,
+       "category": "entertainment"
+      },
+      {
+       "hours_before": 21.2,
+       "amount": 83.82,
+       "category": "entertainment"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "check_location",
+    "arguments": {},
+    "result": {
+     "km_from_home": 100.7,
+     "usual_km_from_home": 74.0,
+     "largest_earlier_km": 131.2,
+     "percent_of_earlier_payments_at_least_this_far": 19.2
+    }
+   }
+  ],
+  "rejected_attempts": [],
+  "valid": true,
+  "seconds": 19.4,
+  "model": "qwen2.5:7b"
+ },
+ {
+  "case_id": 3365,
+  "is_fraud": 0,
+  "reasons": [
+   {
+    "tool": "find_similar_cases",
+    "fact": "percent_fraud",
+    "value": 4.5,
+    "points_to": "genuine",
+    "explanation": "Only 4.5% of similar payments were fraud, which is a low rate."
+   },
+   {
+    "tool": "get_spending_history",
+    "fact": "this_amount_vs_average",
+    "value": 0.2,
+    "points_to": "genuine",
+    "explanation": "The payment amount is only 20% of the average, which is not unusually large for this category."
+   },
+   {
+    "tool": "get_recent_activity",
+    "fact": "total_spent_vs_usual",
+    "value": 0.0,
+    "points_to": "genuine",
+    "explanation": "There was no recent spending in the last 24 hours, which is consistent with a genuine payment pattern."
+   }
+  ],
+  "could_not_determine": [
+   "The distance from home did not provide a clear indication of fraud or genuine activity."
+  ],
+  "verdict": "likely_genuine",
+  "summary": "The payment is similar to genuine transactions and does not show signs of fraud, such as unusually large amounts or recent bursts of spending.",
+  "tool_calls": [
+   {
+    "tool": "find_similar_cases",
+    "arguments": {},
+    "result": {
+     "searched_for": "2019 payments in health_fitness, amount within 20%, time within 1 hour(s)",
+     "similar_payments": 1361,
+     "of_which_fraud": 61,
+     "percent_fraud": 4.5,
+     "percent_fraud_among_all_2019_payments": 0.56
+    }
+   },
+   {
+    "tool": "get_spending_history",
+    "arguments": {},
+    "result": {
+     "this_amount": 18.41,
+     "this_category": "health_fitness",
+     "this_hour": 22,
+     "earlier_payments": 463,
+     "first_payment_date": "2019-01-01",
+     "average_amount": 92.66,
+     "largest_amount": 1681.8,
+     "this_amount_vs_average": 0.2,
+     "percent_of_earlier_payments_this_large": 73.7,
+     "earlier_payments_in_this_category": 34,
+     "percent_of_earlier_payments_within_1_hour_of_this_time": 20.7,
+     "average_amount_in_this_category": 51.83,
+     "largest_amount_in_this_category": 137.32,
+     "this_amount_vs_category_average": 0.4
+    }
+   },
+   {
+    "tool": "get_recent_activity",
+    "arguments": {
+     "hours": 24
+    },
+    "result": {
+     "hours_checked": 24,
+     "payments": 0,
+     "total_spent": 0,
+     "usual_payments_in_this_many_hours": 0.9,
+     "usual_spent_in_this_many_hours": 84.9,
+     "total_spent_vs_usual": 0.0,
+     "latest_payments": []
+    }
+   },
+   {
+    "tool": "check_location",
+    "arguments": {},
+    "result": {
+     "km_from_home": 47.2,
+     "usual_km_from_home": 81.7,
+     "largest_earlier_km": 135.7,
+     "percent_of_earlier_payments_at_least_this_far": 84.9
+    }
+   }
+  ],
+  "rejected_attempts": [],
+  "valid": true,
+  "seconds": 14.8,
+  "model": "qwen2.5:7b"
+ },
+ {
+  "case_id": 3871,
+  "is_fraud": 1,
+  "reasons": [
+   {
+    "tool": "find_similar_cases",
+    "fact": "percent_fraud",
+    "value": 23.8,
+    "points_to": "genuine",
+    "explanation": "The percent_fraud among similar payments is 23.8%, which is below 10%, indicating a low likelihood of fraud."
+   },
+   {
+    "tool": "get_spending_history",
+    "fact": "this_amount_vs_average",
+    "value": 0.0,
+    "points_to": "genuine",
+    "explanation": "The payment amount is exactly average, with this_amount_vs_average being 0.0, suggesting it is a typical transaction."
+   },
+   {
+    "tool": "get_recent_activity",
+    "fact": "total_spent",
+    "value": 4399.05,
+    "points_to": "genuine",
+    "explanation": "The total spent in the last 24 hours is 4399.05, which is within the usual range and does not indicate a burst of spending."
+   }
+  ],
+  "could_not_determine": [
+   "The distance from home is almost the same for fraud and genuine payments, so this does not provide a clear indication."
+  ],
+  "verdict": "likely_genuine",
+  "summary": "The payment is similar to typical transactions and does not show signs of a burst in spending or unusually large amounts, suggesting it is likely genuine.",
+  "tool_calls": [
+   {
+    "tool": "find_similar_cases",
+    "arguments": {},
+    "result": {
+     "searched_for": "2019 payments in grocery_net, amount within 20%, time within 1 hour(s)",
+     "similar_payments": 63,
+     "of_which_fraud": 15,
+     "percent_fraud": 23.8,
+     "percent_fraud_among_all_2019_payments": 0.56
+    }
+   },
+   {
+    "tool": "get_spending_history",
+    "arguments": {},
+    "result": {
+     "this_amount": 9.95,
+     "this_category": "grocery_net",
+     "this_hour": 2,
+     "earlier_payments": 6,
+     "first_payment_date": "2020-06-07",
+     "average_amount": 733.17,
+     "largest_amount": 1324.8,
+     "this_amount_vs_average": 0.0,
+     "percent_of_earlier_payments_this_large": 100.0,
+     "earlier_payments_in_this_category": 0,
+     "percent_of_earlier_payments_within_1_hour_of_this_time": 50.0
+    }
+   },
+   {
+    "tool": "get_recent_activity",
+    "arguments": {
+     "hours": 24
+    },
+    "result": {
+     "hours_checked": 24,
+     "payments": 6,
+     "total_spent": 4399.05,
+     "note": "No payments before this window, so there is no usual activity to compare with.",
+     "latest_payments": [
+      {
+       "hours_before": 0.1,
+       "amount": 275.95,
+       "category": "grocery_pos"
+      },
+      {
+       "hours_before": 0.4,
+       "amount": 278.07,
+       "category": "grocery_pos"
+      },
+      {
+       "hours_before": 1.6,
+       "amount": 282.8,
+       "category": "grocery_pos"
+      },
+      {
+       "hours_before": 3.8,
+       "amount": 924.45,
+       "category": "shopping_net"
+      },
+      {
+       "hours_before": 4.0,
+       "amount": 1312.98,
+       "category": "shopping_net"
+      },
+      {
+       "hours_before": 4.6,
+       "amount": 1324.8,
+       "category": "shopping_pos"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "check_location",
+    "arguments": {},
+    "result": {
+     "km_from_home": 82.5,
+     "usual_km_from_home": 97.6,
+     "largest_earlier_km": 128.8,
+     "percent_of_earlier_payments_at_least_this_far": 66.7
+    }
+   }
+  ],
+  "rejected_attempts": [],
+  "valid": true,
+  "seconds": 17.6,
+  "model": "qwen2.5:7b"
+ },
+ {
+  "case_id": 4225,
+  "is_fraud": 1,
+  "reasons": [
+   {
+    "tool": "find_similar_cases",
+    "fact": "percent_fraud",
+    "value": 91.9,
+    "points_to": "fraud",
+    "explanation": "The similar cases show a very high fraud rate of 91.9%."
+   },
+   {
+    "tool": "get_spending_history",
+    "fact": "this_amount_vs_average",
+    "value": 14.8,
+    "points_to": "fraud",
+    "explanation": "The payment amount is 14.8 times the average, which is unusually large and points to fraud."
+   },
+   {
+    "tool": "get_recent_activity",
+    "fact": "total_spent_vs_usual",
+    "value": 24.9,
+    "points_to": "fraud",
+    "explanation": "The total spent in the last 24 hours is 24.9 times the usual, indicating a burst of spending, which is a sign of fraud."
+   }
+  ],
+  "could_not_determine": [
+   "Distance from home is almost the same for fraud and genuine payments, so this does not provide a clear indication."
+  ],
+  "verdict": "likely_fraud",
+  "summary": "The payment is highly suspicious due to the unusually large amount, a burst of spending, and a high fraud rate among similar cases.",
+  "tool_calls": [
+   {
+    "tool": "find_similar_cases",
+    "arguments": {},
+    "result": {
+     "searched_for": "2019 payments in shopping_net, amount within 20%, time within 1 hour(s)",
+     "similar_payments": 963,
+     "of_which_fraud": 885,
+     "percent_fraud": 91.9,
+     "percent_fraud_among_all_2019_payments": 0.56
+    }
+   },
+   {
+    "tool": "get_spending_history",
+    "arguments": {},
+    "result": {
+     "this_amount": 1029.03,
+     "this_category": "shopping_net",
+     "this_hour": 22,
+     "earlier_payments": 510,
+     "first_payment_date": "2019-01-01",
+     "average_amount": 69.53,
+     "largest_amount": 1905.46,
+     "this_amount_vs_average": 14.8,
+     "percent_of_earlier_payments_this_large": 0.6,
+     "earlier_payments_in_this_category": 41,
+     "percent_of_earlier_payments_within_1_hour_of_this_time": 13.7,
+     "average_amount_in_this_category": 151.98,
+     "largest_amount_in_this_category": 1905.46,
+     "this_amount_vs_category_average": 6.8
+    }
+   },
+   {
+    "tool": "get_recent_activity",
+    "arguments": {
+     "hours": 24
+    },
+    "result": {
+     "hours_checked": 24,
+     "payments": 9,
+     "total_spent": 1578.79,
+     "usual_payments_in_this_many_hours": 0.9,
+     "usual_spent_in_this_many_hours": 63.35,
+     "total_spent_vs_usual": 24.9,
+     "latest_payments": [
+      {
+       "hours_before": 0.1,
+       "amount": 49.41,
+       "category": "misc_pos"
+      },
+      {
+       "hours_before": 19.9,
+       "amount": 19.87,
+       "category": "gas_transport"
+      },
+      {
+       "hours_before": 19.9,
+       "amount": 17.91,
+       "category": "gas_transport"
+      },
+      {
+       "hours_before": 20.4,
+       "amount": 15.0,
+       "category": "grocery_net"
+      },
+      {
+       "hours_before": 20.8,
+       "amount": 16.66,
+       "category": "gas_transport"
+      },
+      {
+       "hours_before": 21.8,
+       "amount": 20.15,
+       "category": "gas_transport"
+      },
+      {
+       "hours_before": 22.5,
+       "amount": 310.33,
+       "category": "grocery_pos"
+      },
+      {
+       "hours_before": 23.8,
+       "amount": 51.82,
+       "category": "personal_care"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "check_location",
+    "arguments": {},
+    "result": {
+     "km_from_home": 90.8,
+     "usual_km_from_home": 80.4,
+     "largest_earlier_km": 143.0,
+     "percent_of_earlier_payments_at_least_this_far": 36.7
+    }
+   }
+  ],
+  "rejected_attempts": [],
+  "valid": true,
+  "seconds": 19.6,
+  "model": "qwen2.5:7b"
+ },
+ {
+  "case_id": 1178,
+  "is_fraud": 0,
+  "reasons": [
+   {
+    "tool": "find_similar_cases",
+    "fact": "percent_fraud",
+    "value": 15.3,
+    "points_to": "genuine",
+    "explanation": "The percent_fraud among similar payments is 15.3%, which is relatively low."
+   },
+   {
+    "tool": "get_spending_history",
+    "fact": "this_amount_vs_average",
+    "value": 18.0,
+    "points_to": "genuine",
+    "explanation": "The payment amount is 18.0 times the average amount, which is unusually large but not necessarily fraudulent."
+   },
+   {
+    "tool": "get_recent_activity",
+    "fact": "total_spent_vs_usual",
+    "value": 0.2,
+    "points_to": "genuine",
+    "explanation": "The total spent in the last 24 hours is only 20% of the usual amount, indicating a burst of spending that is a sign of fraud, but this payment does not fit that pattern."
+   }
+  ],
+  "could_not_determine": [
+   "Distance from home is almost the same for fraud and genuine payments, so this does not provide a clear indication."
+  ],
+  "verdict": "likely_genuine",
+  "summary": "The payment amount is unusually large, but the spending pattern and similarity to other flagged payments suggest it is likely genuine.",
+  "tool_calls": [
+   {
+    "tool": "find_similar_cases",
+    "arguments": {},
+    "result": {
+     "searched_for": "2019 payments in shopping_pos, amount within 20%, time within 1 hour(s)",
+     "similar_payments": 177,
+     "of_which_fraud": 27,
+     "percent_fraud": 15.3,
+     "percent_fraud_among_all_2019_payments": 0.56
+    }
+   },
+   {
+    "tool": "get_spending_history",
+    "arguments": {},
+    "result": {
+     "this_amount": 894.11,
+     "this_category": "shopping_pos",
+     "this_hour": 14,
+     "earlier_payments": 1678,
+     "first_payment_date": "2019-01-01",
+     "average_amount": 49.59,
+     "largest_amount": 1474.78,
+     "this_amount_vs_average": 18.0,
+     "percent_of_earlier_payments_this_large": 0.1,
+     "earlier_payments_in_this_category": 162,
+     "percent_of_earlier_payments_within_1_hour_of_this_time": 18.4,
+     "average_amount_in_this_category": 42.08,
+     "largest_amount_in_this_category": 1474.78,
+     "this_amount_vs_category_average": 21.2
+    }
+   },
+   {
+    "tool": "get_recent_activity",
+    "arguments": {
+     "hours": 24
+    },
+    "result": {
+     "hours_checked": 24,
+     "payments": 2,
+     "total_spent": 39.0,
+     "usual_payments_in_this_many_hours": 4.0,
+     "usual_spent_in_this_many_hours": 197.52,
+     "total_spent_vs_usual": 0.2,
+     "latest_payments": [
+      {
+       "hours_before": 16.2,
+       "amount": 3.54,
+       "category": "shopping_net"
+      },
+      {
+       "hours_before": 22.2,
+       "amount": 35.46,
+       "category": "food_dining"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "check_location",
+    "arguments": {},
+    "result": {
+     "km_from_home": 36.1,
+     "usual_km_from_home": 79.2,
+     "largest_earlier_km": 141.6,
+     "percent_of_earlier_payments_at_least_this_far": 90.2
+    }
+   }
+  ],
+  "rejected_attempts": [],
+  "valid": true,
+  "seconds": 20.1,
+  "model": "qwen2.5:7b"
+ },
+ {
+  "case_id": 2516,
+  "is_fraud": 1,
+  "reasons": [
+   {
+    "tool": "find_similar_cases",
+    "fact": "percent_fraud",
+    "value": 75.0,
+    "points_to": "fraud",
+    "explanation": "The similar payments show a high fraud rate of 75.0%, indicating a strong likelihood of fraud."
+   },
+   {
+    "tool": "get_spending_history",
+    "fact": "this_amount_vs_average",
+    "value": 13.3,
+    "points_to": "fraud",
+    "explanation": "The payment amount is 13.3 times the average, which is unusually large and points towards fraud."
+   },
+   {
+    "tool": "get_recent_activity",
+    "fact": "total_spent_vs_usual",
+    "value": 11.9,
+    "points_to": "fraud",
+    "explanation": "The total spent in the last 24 hours is 11.9 times the usual, which is a significant increase and a strong sign of fraud."
+   }
+  ],
+  "could_not_determine": [
+   "Distance from home is almost the same for fraud and genuine payments, so this does not provide a clear indication."
+  ],
+  "verdict": "likely_fraud",
+  "summary": "The payment is highly suspicious due to the unusually large amount, a high percentage of similar flagged payments being fraudulent, and a significant increase in spending in the last 24 hours.",
+  "tool_calls": [
+   {
+    "tool": "find_similar_cases",
+    "arguments": {},
+    "result": {
+     "searched_for": "2019 payments in misc_net, amount within 20%, time within 1 hour(s)",
+     "similar_payments": 36,
+     "of_which_fraud": 27,
+     "percent_fraud": 75.0,
+     "percent_fraud_among_all_2019_payments": 0.56
+    }
+   },
+   {
+    "tool": "get_spending_history",
+    "arguments": {},
+    "result": {
+     "this_amount": 841.86,
+     "this_category": "misc_net",
+     "this_hour": 13,
+     "earlier_payments": 898,
+     "first_payment_date": "2019-01-01",
+     "average_amount": 63.45,
+     "largest_amount": 2967.92,
+     "this_amount_vs_average": 13.3,
+     "percent_of_earlier_payments_this_large": 0.3,
+     "earlier_payments_in_this_category": 60,
+     "percent_of_earlier_payments_within_1_hour_of_this_time": 14.0,
+     "average_amount_in_this_category": 65.4,
+     "largest_amount_in_this_category": 810.29,
+     "this_amount_vs_category_average": 12.9
+    }
+   },
+   {
+    "tool": "get_recent_activity",
+    "arguments": {
+     "hours": 24
+    },
+    "result": {
+     "hours_checked": 24,
+     "payments": 3,
+     "total_spent": 1392.28,
+     "usual_payments_in_this_many_hours": 1.9,
+     "usual_spent_in_this_many_hours": 117.2,
+     "total_spent_vs_usual": 11.9,
+     "latest_payments": [
+      {
+       "hours_before": 1.3,
+       "amount": 974.94,
+       "category": "shopping_net"
+      },
+      {
+       "hours_before": 10.3,
+       "amount": 349.74,
+       "category": "grocery_pos"
+      },
+      {
+       "hours_before": 21.2,
+       "amount": 67.6,
+       "category": "home"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "check_location",
+    "arguments": {},
+    "result": {
+     "km_from_home": 131.6,
+     "usual_km_from_home": 77.2,
+     "largest_earlier_km": 140.4,
+     "percent_of_earlier_payments_at_least_this_far": 0.8
+    }
+   }
+  ],
+  "rejected_attempts": [],
+  "valid": true,
+  "seconds": 22.6,
+  "model": "qwen2.5:7b"
+ },
+ {
+  "case_id": 2452,
+  "is_fraud": 0,
+  "reasons": [
+   {
+    "tool": "find_similar_cases",
+    "fact": "percent_fraud",
+    "value": 0.5,
+    "points_to": "genuine",
+    "explanation": "Only 0.5% of similar payments were fraud, suggesting this payment is genuine."
+   },
+   {
+    "tool": "get_spending_history",
+    "fact": "this_amount_vs_average",
+    "value": 0.2,
+    "points_to": "genuine",
+    "explanation": "The payment amount is 20% of the average, which is within the range of usual activity."
+   },
+   {
+    "tool": "get_recent_activity",
+    "fact": "total_spent_vs_usual",
+    "value": 13.7,
+    "points_to": "genuine",
+    "explanation": "The total spent in the last 24 hours is 13.7 times the usual, but this is not unusually high for this customer."
+   }
+  ],
+  "could_not_determine": [
+   "Distance from home is almost the same for fraud and genuine payments, so this does not provide a clear indication."
+  ],
+  "verdict": "likely_genuine",
+  "summary": "The payment is likely genuine based on the low fraud rate among similar transactions and the amount being within the usual range for this customer.",
+  "tool_calls": [
+   {
+    "tool": "find_similar_cases",
+    "arguments": {},
+    "result": {
+     "searched_for": "2019 payments in misc_pos, amount within 20%, time within 1 hour(s)",
+     "similar_payments": 1030,
+     "of_which_fraud": 5,
+     "percent_fraud": 0.5,
+     "percent_fraud_among_all_2019_payments": 0.56
+    }
+   },
+   {
+    "tool": "get_spending_history",
+    "arguments": {},
+    "result": {
+     "this_amount": 9.06,
+     "this_category": "misc_pos",
+     "this_hour": 13,
+     "earlier_payments": 890,
+     "first_payment_date": "2019-01-03",
+     "average_amount": 59.07,
+     "largest_amount": 2283.19,
+     "this_amount_vs_average": 0.2,
+     "percent_of_earlier_payments_this_large": 70.6,
+     "earlier_payments_in_this_category": 55,
+     "percent_of_earlier_payments_within_1_hour_of_this_time": 18.5,
+     "average_amount_in_this_category": 39.74,
+     "largest_amount_in_this_category": 535.05,
+     "this_amount_vs_category_average": 0.2
+    }
+   },
+   {
+    "tool": "get_recent_activity",
+    "arguments": {
+     "hours": 24
+    },
+    "result": {
+     "hours_checked": 24,
+     "payments": 3,
+     "total_spent": 1487.39,
+     "usual_payments_in_this_many_hours": 1.9,
+     "usual_spent_in_this_many_hours": 108.7,
+     "total_spent_vs_usual": 13.7,
+     "latest_payments": [
+      {
+       "hours_before": 4.1,
+       "amount": 55.26,
+       "category": "gas_transport"
+      },
+      {
+       "hours_before": 12.5,
+       "amount": 47.93,
+       "category": "gas_transport"
+      },
+      {
+       "hours_before": 14.7,
+       "amount": 1384.2,
+       "category": "shopping_net"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "check_location",
+    "arguments": {},
+    "result": {
+     "km_from_home": 119.0,
+     "usual_km_from_home": 81.3,
+     "largest_earlier_km": 142.3,
+     "percent_of_earlier_payments_at_least_this_far": 6.1
+    }
+   }
+  ],
+  "rejected_attempts": [],
+  "valid": true,
+  "seconds": 19.9,
+  "model": "qwen2.5:7b"
+ },
+ {
+  "case_id": 3862,
+  "is_fraud": 1,
+  "reasons": [
+   {
+    "tool": "find_similar_cases",
+    "fact": "percent_fraud",
+    "value": 98.5,
+    "points_to": "fraud",
+    "explanation": "The similar payments show a very high fraud rate of 98.5%."
+   },
+   {
+    "tool": "get_recent_activity",
+    "fact": "total_spent_vs_usual",
+    "value": 9.6,
+    "points_to": "fraud",
+    "explanation": "The customer spent 9.6 times their usual amount in the last 24 hours, which is a strong sign of fraud."
+   }
+  ],
+  "could_not_determine": [
+   "The distance from home did not provide any useful information as it is almost the same for both fraud and genuine payments."
+  ],
+  "verdict": "likely_fraud",
+  "summary": "Given the high fraud rate among similar payments and the large burst of spending, this payment is likely fraudulent.",
+  "tool_calls": [
+   {
+    "tool": "find_similar_cases",
+    "arguments": {},
+    "result": {
+     "searched_for": "2019 payments in gas_transport, amount within 20%, time within 1 hour(s)",
+     "similar_payments": 66,
+     "of_which_fraud": 65,
+     "percent_fraud": 98.5,
+     "percent_fraud_among_all_2019_payments": 0.56
+    }
+   },
+   {
+    "tool": "get_spending_history",
+    "arguments": {},
+    "result": {
+     "this_amount": 18.32,
+     "this_category": "gas_transport",
+     "this_hour": 1,
+     "earlier_payments": 1985,
+     "first_payment_date": "2019-01-01",
+     "average_amount": 68.11,
+     "largest_amount": 8845.93,
+     "this_amount_vs_average": 0.3,
+     "percent_of_earlier_payments_this_large": 64.2,
+     "earlier_payments_in_this_category": 272,
+     "percent_of_earlier_payments_within_1_hour_of_this_time": 12.7,
+     "average_amount_in_this_category": 59.92,
+     "largest_amount_in_this_category": 114.53,
+     "this_amount_vs_category_average": 0.3
+    }
+   },
+   {
+    "tool": "get_recent_activity",
+    "arguments": {
+     "hours": 24
+    },
+    "result": {
+     "hours_checked": 24,
+     "payments": 6,
+     "total_spent": 2437.78,
+     "usual_payments_in_this_many_hours": 3.8,
+     "usual_spent_in_this_many_hours": 253.84,
+     "total_spent_vs_usual": 9.6,
+     "latest_payments": [
+      {
+       "hours_before": 0.3,
+       "amount": 20.26,
+       "category": "gas_transport"
+      },
+      {
+       "hours_before": 2.2,
+       "amount": 956.21,
+       "category": "shopping_net"
+      },
+      {
+       "hours_before": 3.2,
+       "amount": 825.2,
+       "category": "shopping_pos"
+      },
+      {
+       "hours_before": 8.1,
+       "amount": 50.53,
+       "category": "misc_pos"
+      },
+      {
+       "hours_before": 15.2,
+       "amount": 313.56,
+       "category": "grocery_pos"
+      },
+      {
+       "hours_before": 23.8,
+       "amount": 272.02,
+       "category": "grocery_pos"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "check_location",
+    "arguments": {},
+    "result": {
+     "km_from_home": 35.5,
+     "usual_km_from_home": 74.8,
+     "largest_earlier_km": 134.7,
+     "percent_of_earlier_payments_at_least_this_far": 88.7
+    }
+   }
+  ],
+  "rejected_attempts": [],
+  "valid": true,
+  "seconds": 14.8,
+  "model": "qwen2.5:7b"
+ },
+ {
+  "case_id": 3255,
+  "is_fraud": 0,
+  "reasons": [
+   {
+    "tool": "find_similar_cases",
+    "fact": "percent_fraud",
+    "value": 0.1,
+    "points_to": "genuine",
+    "explanation": "Only 0.1% of similar payments were fraud, suggesting this payment is genuine."
+   },
+   {
+    "tool": "get_spending_history",
+    "fact": "this_amount_vs_average",
+    "value": 0.4,
+    "points_to": "genuine",
+    "explanation": "The payment amount is 40% of the average, which is within the usual range for this customer."
+   },
+   {
+    "tool": "get_recent_activity",
+    "fact": "total_spent_vs_usual",
+    "value": 2.3,
+    "points_to": "fraud",
+    "explanation": "The customer spent 2.3 times their usual amount in the last 24 hours, which is a sign of fraud."
+   }
+  ],
+  "could_not_determine": [
+   "Distance from home did not provide a clear indication of fraud or genuine activity."
+  ],
+  "verdict": "likely_fraud",
+  "summary": "The payment is likely fraudulent due to the significant increase in spending, while the other factors suggest it is a genuine transaction. Further investigation is recommended.",
+  "tool_calls": [
+   {
+    "tool": "find_similar_cases",
+    "arguments": {},
+    "result": {
+     "searched_for": "2019 payments in personal_care, amount within 20%, time within 1 hour(s)",
+     "similar_payments": 1950,
+     "of_which_fraud": 1,
+     "percent_fraud": 0.1,
+     "percent_fraud_among_all_2019_payments": 0.56
+    }
+   },
+   {
+    "tool": "get_spending_history",
+    "arguments": {},
+    "result": {
+     "this_amount": 31.98,
+     "this_category": "personal_care",
+     "this_hour": 22,
+     "earlier_payments": 2372,
+     "first_payment_date": "2019-01-01",
+     "average_amount": 87.11,
+     "largest_amount": 2228.7,
+     "this_amount_vs_average": 0.4,
+     "percent_of_earlier_payments_this_large": 66.2,
+     "earlier_payments_in_this_category": 185,
+     "percent_of_earlier_payments_within_1_hour_of_this_time": 16.5,
+     "average_amount_in_this_category": 51.5,
+     "largest_amount_in_this_category": 214.93,
+     "this_amount_vs_category_average": 0.6
+    }
+   },
+   {
+    "tool": "get_recent_activity",
+    "arguments": {
+     "hours": 24
+    },
+    "result": {
+     "hours_checked": 24,
+     "payments": 3,
+     "total_spent": 942.75,
+     "usual_payments_in_this_many_hours": 4.7,
+     "usual_spent_in_this_many_hours": 409.86,
+     "total_spent_vs_usual": 2.3,
+     "latest_payments": [
+      {
+       "hours_before": 4.6,
+       "amount": 872.92,
+       "category": "shopping_net"
+      },
+      {
+       "hours_before": 5.0,
+       "amount": 1.49,
+       "category": "personal_care"
+      },
+      {
+       "hours_before": 6.4,
+       "amount": 68.34,
+       "category": "kids_pets"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "check_location",
+    "arguments": {},
+    "result": {
+     "km_from_home": 110.3,
+     "usual_km_from_home": 80.5,
+     "largest_earlier_km": 144.0,
+     "percent_of_earlier_payments_at_least_this_far": 14.5
+    }
+   }
+  ],
+  "rejected_attempts": [],
+  "valid": true,
+  "seconds": 17.6,
+  "model": "qwen2.5:7b"
+ },
+ {
+  "case_id": 813,
+  "is_fraud": 1,
+  "reasons": [
+   {
+    "tool": "find_similar_cases",
+    "fact": "percent_fraud",
+    "value": 74.9,
+    "points_to": "fraud",
+    "explanation": "The similar cases show a high percentage of fraud (74.9%)."
+   },
+   {
+    "tool": "get_spending_history",
+    "fact": "this_amount_vs_average",
+    "value": 15.2,
+    "points_to": "fraud",
+    "explanation": "The payment amount is 15.2 times the average, which is unusually large and often associated with fraud."
+   },
+   {
+    "tool": "get_recent_activity",
+    "fact": "total_spent_vs_usual",
+    "value": 7.0,
+    "points_to": "fraud",
+    "explanation": "The customer spent 7.0 times their usual amount in the last 24 hours, indicating a burst of spending typical of fraud."
+   }
+  ],
+  "could_not_determine": [
+   "Distance from home is almost the same for fraud and genuine payments, so this does not provide a clear indication."
+  ],
+  "verdict": "likely_fraud",
+  "summary": "The payment is highly suspicious due to the unusually large amount and a burst of spending, both of which are strong indicators of fraud. The high similarity to fraudulent cases also supports this conclusion.",
+  "tool_calls": [
+   {
+    "tool": "find_similar_cases",
+    "arguments": {},
+    "result": {
+     "searched_for": "2019 payments in shopping_pos, amount within 20%, time within 1 hour(s)",
+     "similar_payments": 431,
+     "of_which_fraud": 323,
+     "percent_fraud": 74.9,
+     "percent_fraud_among_all_2019_payments": 0.56
+    }
+   },
+   {
+    "tool": "get_spending_history",
+    "arguments": {},
+    "result": {
+     "this_amount": 962.61,
+     "this_category": "shopping_pos",
+     "this_hour": 23,
+     "earlier_payments": 1183,
+     "first_payment_date": "2019-01-01",
+     "average_amount": 63.19,
+     "largest_amount": 1476.18,
+     "this_amount_vs_average": 15.2,
+     "percent_of_earlier_payments_this_large": 0.3,
+     "earlier_payments_in_this_category": 114,
+     "percent_of_earlier_payments_within_1_hour_of_this_time": 12.0,
+     "average_amount_in_this_category": 49.58,
+     "largest_amount_in_this_category": 1476.18,
+     "this_amount_vs_category_average": 19.4
+    }
+   },
+   {
+    "tool": "get_recent_activity",
+    "arguments": {
+     "hours": 24
+    },
+    "result": {
+     "hours_checked": 24,
+     "payments": 2,
+     "total_spent": 1272.08,
+     "usual_payments_in_this_many_hours": 2.9,
+     "usual_spent_in_this_many_hours": 181.96,
+     "total_spent_vs_usual": 7.0,
+     "latest_payments": [
+      {
+       "hours_before": 1.6,
+       "amount": 973.1,
+       "category": "shopping_pos"
+      },
+      {
+       "hours_before": 23.7,
+       "amount": 298.98,
+       "category": "grocery_pos"
+      }
+     ]
+    }
+   },
+   {
+    "tool": "check_location",
+    "arguments": {},
+    "result": {
+     "km_from_home": 72.6,
+     "usual_km_from_home": 80.3,
+     "largest_earlier_km": 140.7,
+     "percent_of_earlier_payments_at_least_this_far": 58.5
+    }
+   }
+  ],
+  "rejected_attempts": [],
+  "valid": true,
+  "seconds": 16.7,
+  "model": "qwen2.5:7b"
+ }
+]
